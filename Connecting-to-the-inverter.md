@@ -1,20 +1,96 @@
+## Overview
+
+Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
+
+* **Preferred option**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 502 (for older firmware versions) or port 6607 (for firmware versions starting from December 2021). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
+
+* Port 502 of the IP with which your inverter and/or dongle is connected to your home network. In the example diagrams below, this would be either port 192.168.1.195 or 192.168.1.196
+
+  Important notes:
+
+  - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter;
+  - Huawei has disabled this port completely in recent firmware versions when you are not using a dongle (eg. 192.168.1.195 in the example below will not work anymore)
 
 **With Dongle**
 
 ![image](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)
 
-* Port 6607 or 502 depends on your current firmware of the inverter.
-* But If you can connect with the latested APP to the inverter, then it will be 6607.
-* Update the Inverter AND Dongle to the latest firmware/software currently available
-* Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter
-
 **Without Dongle**
 
 ![image](https://user-images.githubusercontent.com/2150060/158995073-f50ce980-71d4-4c70-996d-1a7d82729442.png)
 
-For Option A or without Dongle, HA needs to be connect to your Home Network (eg 192.168.1.X) AND Inverter AP (192.168.200.101).
 
-So HA needs to run on a Host with 2 network interfaces
-(eg RPI : LAN = Home Network / Wifi = Inverter AP)
+## Getting connectivity between HA on your home network and the inverter AP
 
-Or you need to Bridge the 2 Networks together (eg router/AP), so HA can access both at the same time.
+To get connectivity between your Home Assistant server on your home network and the `192.168.200.1` you need to setup a wireless network bridge to the inverter AP. This requires sufficient network knowledge with regards to routing, firewalling, etc!
+
+### Using a WiFi USB stick on your HA server
+
+The most straightforward approach is to use an USB WiFi stick, or use the built-in WiFi or your Home Assistant server (for instance: the WiFi functionality of your Raspberry Pi 4). This must be a dedicated WiFi device: it is not possible to connect the same WiFi interface to both your home network and the invertwer WiFi at the same time (*).
+
+You can configure this device in Hass.io via `Configuration` -> `Add-ons, Backups & Supervisor` -> `System` -> `Change` (next to IP address) -> `WLAN<x>`. 
+
+![image](https://user-images.githubusercontent.com/2150060/160776959-a0c8d839-e9e9-4c8f-9dd4-9ea491b3f69b.png)
+
+(*) Some WiFi dongles might support multiple connections by separating it into multiple VLAN's. This is considered an advanced use-case, and is not covered in this README.
+
+### Using a dedicated WLAN Bridge
+
+This approach is recommended when your Home Assistant server is positioned too far from the inverter to connect to it's WiFi. It requires a good understanding of IP routing and suitable hardware.
+
+Some devices marketed as WLAN Repeaters can also be configured in 'client mode', which creates a bridge between your home netwerk and inverter WiFi.
+
+For example: [TP-link TL-WR802N: Configure the Router in Client Mode](https://www.tp-link.com/us/user-guides/tl-wr802n_v4/chapter-8-configure-the-router-in-client-mode#ug-sub-title-6)
+
+After setting up your WLAN device in 'client mode', you need to add a static route on your home network router to `192.168.200.0/24` via that WLAN bridge. Otherwise the devices in your network won't know how to reach the inverter subnet.
+
+*Note:* Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
+
+### Using OpenWRT
+
+Below you can find the relevant parts of some config files that create a bridge between your home network and the inverter AP. The latter is put into a separate `sun` firewall zone, and all traffic between `lan` and `sun` is allowed for the moment. You're welcome to contribute a more strict set of firewall rules to this guide.
+
+This config can be achieved through the LUCI Web-GUI, but is spread across multiple pages and tabs.
+
+`/etc/config/network`:
+
+```
+config interface 'wlan'
+        option proto 'dhcp'
+        option defaultroute '0'
+```
+
+Note that failing to set 'defaultroute' to 0 will result in loss of internet connectivity as the OpenWRT router will try to route all internet traffic over the inverter instead of your ISP!
+
+`/etc/config/wireless`:
+
+```
+config wifi-iface 'wifinet0'
+        option key 'Changeme'
+        option ssid 'SUN2000-HV0123456789'
+        option device 'radio0'
+        option mode 'sta'
+        option bssid '94:25:33:12:34:56'
+        option encryption 'psk2'
+        option network 'wlan'
+```
+
+`/etc/config/firewall`:
+
+```
+config zone
+        option input 'ACCEPT'
+        option name 'sun'
+        option output 'ACCEPT'
+        option forward 'ACCEPT'
+        option masq '1'
+        option network 'wlan'
+
+config forwarding
+        option dest 'sun'
+        option src 'lan'
+
+config forwarding
+        option dest 'lan'
+        option src 'sun'
+```
