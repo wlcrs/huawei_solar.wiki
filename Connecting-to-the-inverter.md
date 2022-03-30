@@ -94,3 +94,12 @@ config forwarding
         option dest 'lan'
         option src 'sun'
 ```
+
+## Verifying connectivity
+
+Before continuing with the setup of the integration, you should test whether you can ping the inverter on `192.168.200.1`. You can use one of the SSH/Terminal add-ons of HA, or use a terminal in the VSCode add-on.
+
+A successful test looks like this:
+
+![image](https://user-images.githubusercontent.com/2150060/160777884-3c5171e2-7818-4870-b9de-240c20da9216.png)
+
