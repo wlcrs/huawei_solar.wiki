@@ -9,7 +9,7 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
   Important notes:
 
   - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter;
-  - Huawei has disabled this port completely in recent firmware versions when you are not using a dongle (eg. 192.168.1.195 in the example below will not work anymore)
+  - Huawei has disabled this port completely in recent firmware versions when you are not using a dongle (eg. 192.168.1.195 in the example *without dongle* below will not work anymore)
 
 **With Dongle**
 
