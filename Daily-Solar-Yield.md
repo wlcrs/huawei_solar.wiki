@@ -1,0 +1,53 @@
+The "Daily Yield" reported by the inverter is the output yield of the inverter, and not the input from your solar panels. For installations which have a battery connected to it, this is a significant difference: it includes the yield from discharging the battery, but misses the yield used to charge the battery. FusionSolar computes the "Yield" by combining the values from "Daily Yield", "Battery Day Charge" and "Battery Day Discharge":
+
+```
+Input Yield = Daily Yield - Battery Day Discharge + Battery Day Charge
+```
+
+However, this simple computation can mean that the input yield value decreases slightly throughout the day, as the 'Battery Day Discharge' value can decrease a bit more than the 'Daily Yield' decreases. This makes it unsuitable for usage in the Home Assistant Energy Dashboard, as this expects a monotonically increasing value.
+
+## Computing the 'Daily Solar Yield'
+
+By 'Daily Solar Yield' we mean the yield of your solar panels, minus any efficiency losses by the inverter.
+
+A simple approach is to take the Riemann sum from the 'Active Power' sensor:
+
+```
+- platform: integration
+  source: sensor.active_power
+  name: active_power_riemann
+  round: 3
+```
+
+This approach overestimates the actual yield, as it does not take into account the efficiency losses of the inverter. The following [solution](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/1483?u=wlcrs) was found to approach the real 'Daily Solar Yield' much better:
+
+```
+- name: "input_power_with_efficiency_loss"
+  unique_id: "input_power_with_efficiency_loss"
+  unit_of_measurement: "W"
+  device_class: power
+  state_class: measurement
+  state: >-
+    {% set inverter_rating = 3000 %} # adjust this value to the rated power of your inverter
+    {% set inpower = states('sensor.input_power')|float(0) %}
+    {% if inpower < (inverter_rating*0.1) %}
+      {{ inpower * 0.90 }}
+    {% elif inpower < (inverter_rating*0.2) %}  
+      {{ inpower * 0.95 }}
+    {% else %}
+      {{ inpower * 0.98 }}
+    {% endif %}
+```
+
+The values above were derived from the inverter datasheet, which features the following graph:
+
+![image](https://user-images.githubusercontent.com/2150060/161748272-9cbf0f6a-3a93-4fa4-8355-0f7d539e7566.png)
+
+Now you can use this adjusted value to get a better Riemann sum:
+
+```
+- platform: integration
+  source: sensor.input_power_with_efficiency_loss
+  name: solar_energy_riemann
+  round: 3
+```
