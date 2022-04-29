@@ -4,7 +4,7 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 
 * **Preferred option**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 502 (for older firmware versions) or port 6607 (for firmware versions starting from December 2021). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
 
-* Port 502 of the IP with which your inverter and/or dongle is connected to your home network. In the example diagrams below, this would be either port 192.168.1.195 or 192.168.1.196
+* **Deprecated option (does not work anymore in firmware versions starting from December 2021)**: Port 502 of the IP with which your inverter and/or dongle is connected to your home network. In the example diagrams below, this would be either port 192.168.1.195 or 192.168.1.196
 
   Important notes:
 
