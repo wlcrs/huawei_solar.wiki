@@ -46,7 +46,7 @@ For example: [TP-link TL-WR802N: Configure the Router in Client Mode](https://ww
 
 After setting up your WLAN device in 'client mode', you need to add a static route on your home network router to `192.168.200.0/24` via that WLAN bridge. Otherwise the devices in your network won't know how to reach the inverter subnet.
 
-*Note:* Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
+**Note:** Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
 
 ### Using OpenWRT
 
@@ -96,6 +96,9 @@ config forwarding
         option dest 'lan'
         option src 'sun'
 ```
+
+
+**Note:** this guide assumes that you are using the OpenWRT-device as your home network router. If this is not the case, you'll need to add an extra route to the `192.168.200.0/24` subnet in your router. This may not be possible if you are using a locked-down device provided by your ISP.
 
 ## Verifying connectivity
 
