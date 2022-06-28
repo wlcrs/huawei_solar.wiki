@@ -98,7 +98,12 @@ config forwarding
 ```
 
 
-**Note:** this guide assumes that you are using the OpenWRT-device as your home network router. If this is not the case, you'll need to add an extra route to the `192.168.200.0/24` subnet in your router. This may not be possible if you are using a locked-down device provided by your ISP.
+**Note:** this guide assumes that you are using the OpenWRT-device as your home network router. If this is not the case, you'll need to add an extra route to the `192.168.200.0/24` subnet in your router. This may not be possible if you are using a locked-down device provided by your ISP. Alternatively, you can add some iptables-rules to work around this (please add these to this wiki-guide if you choose to use this solution!)
+
+
+### Using DD-WRT
+
+The following guide explains how you can setup a network bridge and iptables-rules in DD-WRT: [How to connect to SUN2000 from DD-WRT](https://skyboo.net/2021/07/how-to-connect-to-sun2000-from-dd-wrt/)
 
 ## Verifying connectivity
 
