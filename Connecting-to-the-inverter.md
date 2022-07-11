@@ -49,10 +49,6 @@ After setting up your WLAN device in 'client mode', you need to add a static rou
 **Note:** Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
 
 ### Using OpenWRT
-![This diagram for a signal radio router. ](https://community-assets.home-assistant.io/original/4X/c/c/4/cc4de3a0632eb71ad58c8460d8c219e2c8e22fd4.png)
-![dual radio router](https://community-assets.home-assistant.io/original/4X/c/5/1/c51602d911fb059c8cf233fca66c69d5b006d5f4.png)
-
-details for the Openwrt method can be found in this https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/1817?u=yousaf465 and subsequent posts. 
 
 Below you can find the relevant parts of some config files that create a bridge between your home network and the inverter AP. The latter is put into a separate `sun` firewall zone, and all traffic between `lan` and `sun` is allowed for the moment. You're welcome to contribute a more strict set of firewall rules to this guide.
 
