@@ -1,5 +1,31 @@
 ## Overview
 
+This integration supports two connection modes to SUN2000 inverters:
+- [direct serial connection to the RS485A1 and RS485B1 pins of the COM port (**Recommended**)](#serial-connection)
+- [network connection](#network-connection)
+
+## Serial connection
+
+To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://www.aliexpress.com/item/32548472327.html) or [Amazon.de](https://amzn.to/3yJ9pCu).
+
+![usb-to-rs485](https://user-images.githubusercontent.com/2150060/179545465-9536045a-7fd8-4d2e-8678-ecd24f9eeb7c.jpg)
+
+Connect the RS485A1 and RS485B1 pins from the COM-port of your (primary) inverter to the two screw terminals of the USB-adapter. 
+
+In the case of SUN2000L-(2KTL-6KTL)-L1 inverters, these are pins 1 and 2 of the COM-port:
+![sun2000l-com-port](https://user-images.githubusercontent.com/2150060/179545746-b598d637-ca14-4f7d-a4b7-297a897787e4.png)
+
+Consult the manual of your inverter to verify where these pins are located.
+
+Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is `00000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
+
+* Baud rate: `9600`
+* Protocol type: `MODBUS`
+* Com address: `1`
+* RS485 Bus Frame capture: `1`
+
+## Network connection
+
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
 * **Preferred option**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 502 (for older firmware versions) or port 6607 (for firmware versions starting from December 2021). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
