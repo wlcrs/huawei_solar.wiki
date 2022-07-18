@@ -46,11 +46,11 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 ![image](https://user-images.githubusercontent.com/2150060/158995073-f50ce980-71d4-4c70-996d-1a7d82729442.png)
 
 
-## Getting connectivity between HA on your home network and the inverter AP
+### Getting connectivity between HA on your home network and the inverter AP
 
 To get connectivity between your Home Assistant server on your home network and the `192.168.200.1` you need to setup a wireless network bridge to the inverter AP. This requires sufficient network knowledge with regards to routing, firewalling, etc!
 
-### Using a WiFi USB stick on your HA server
+#### Using a WiFi USB stick on your HA server
 
 The most straightforward approach is to use an USB WiFi stick, or use the built-in WiFi or your Home Assistant server (for instance: the WiFi functionality of your Raspberry Pi 4). This must be a dedicated WiFi device: it is not possible to connect the same WiFi interface to both your home network and the invertwer WiFi at the same time (*).
 
@@ -62,7 +62,7 @@ Before you scan for Access Points and establish a connection to your inverter's 
 
 (*) Some WiFi dongles might support multiple connections by separating it into multiple VLAN's. This is considered an advanced use-case, and is not covered in this README.
 
-### Using a dedicated WLAN Bridge
+#### Using a dedicated WLAN Bridge
 
 This approach is recommended when your Home Assistant server is positioned too far from the inverter to connect to it's WiFi. It requires a good understanding of IP routing and suitable hardware.
 
@@ -74,7 +74,7 @@ After setting up your WLAN device in 'client mode', you need to add a static rou
 
 **Note:** Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
 
-### Using OpenWRT
+#### Using OpenWRT
 
 Below you can find the relevant parts of some config files that create a bridge between your home network and the inverter AP. The latter is put into a separate `sun` firewall zone, and all traffic between `lan` and `sun` is allowed for the moment. You're welcome to contribute a more strict set of firewall rules to this guide.
 
@@ -127,11 +127,11 @@ config forwarding
 **Note:** this guide assumes that you are using the OpenWRT-device as your home network router. If this is not the case, you'll need to add an extra route to the `192.168.200.0/24` subnet in your router. This may not be possible if you are using a locked-down device provided by your ISP. Alternatively, you can add some iptables-rules to work around this (please add these to this wiki-guide if you choose to use this solution!)
 
 
-### Using DD-WRT
+#### Using DD-WRT
 
 The following guide explains how you can setup a network bridge and iptables-rules in DD-WRT: [How to connect to SUN2000 from DD-WRT](https://skyboo.net/2021/07/how-to-connect-to-sun2000-from-dd-wrt/)
 
-## Verifying connectivity
+### Verifying connectivity
 
 Before continuing with the setup of the integration, you should test whether you can ping the inverter on `192.168.200.1`. You can use one of the SSH/Terminal add-ons of HA, or use a terminal in the VSCode add-on.
 
