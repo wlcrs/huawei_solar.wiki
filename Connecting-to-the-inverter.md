@@ -13,9 +13,15 @@ To use the direct serial connection, you need an "USB to RS485 converter". These
 Connect the RS485A1 and RS485B1 pins from the COM-port of your (primary) inverter to the two screw terminals of the USB-adapter. 
 
 In the case of SUN2000L-(2KTL-6KTL)-L1 inverters, these are pins 1 and 2 of the COM-port:
+
 ![sun2000l-com-port](https://user-images.githubusercontent.com/2150060/179545746-b598d637-ca14-4f7d-a4b7-297a897787e4.png)
 
+
 Consult the manual of your inverter to verify where these pins are located.
+
+Your Power meter, battery and secondary inverters - if present - are normally connected to the RS485A2 and RS485B2 pins of the COM-port:
+
+![Real World View](https://user-images.githubusercontent.com/2150060/179707431-99ceb077-7e92-41ac-8179-2d337c288bcd.png)
 
 Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is `00000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
 
