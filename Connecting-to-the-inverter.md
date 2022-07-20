@@ -6,7 +6,7 @@ This integration supports two connection modes to SUN2000 inverters:
 
 ## Serial connection
 
-To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://www.aliexpress.com/item/32548472327.html) or [Amazon.de](https://amzn.to/3yJ9pCu).
+To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://s.click.aliexpress.com/e/_DddQ7Ib) or [Amazon.de](https://amzn.to/3yJ9pCu).
 
 ![usb-to-rs485](https://user-images.githubusercontent.com/2150060/179545465-9536045a-7fd8-4d2e-8678-ecd24f9eeb7c.jpg)
 
