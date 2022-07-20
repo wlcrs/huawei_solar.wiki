@@ -1,4 +1,4 @@
-If you have more than 1 SUN2000 inverter in your installation, these will normally be daisy-chained together:  the RS485_1 pins of the *slave* inverter(s) will be connected to the RS485_2 pins of your *master* inverter.
+If you have more than 1 SUN2000 inverter in your installation, these will normally be daisy-chained together via the RS485A1 and RS485B1 pins of the COM-port of each inverter.
 
 The integration supports querying these *slave* inverters through a connection to the *master* inverter.
 
