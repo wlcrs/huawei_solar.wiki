@@ -40,7 +40,8 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 
   Important notes:
 
-  - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual: [SDongleA-05 Modbus TCP Guide](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf));
+  - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf) or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
+);
   - Huawei has disabled this port completely in recent firmware versions when you are not using a dongle (eg. 192.168.1.195 in the example *without dongle* below will not work anymore)
 
 **With Dongle**
