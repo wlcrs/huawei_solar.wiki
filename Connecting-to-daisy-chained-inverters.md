@@ -2,6 +2,10 @@ If you have more than 1 SUN2000 inverter in your installation, these will normal
 
 The integration supports querying these *slave* inverters through a connection to the *master* inverter.
 
+![Manual Excerpt multiple inverters](https://user-images.githubusercontent.com/2150060/180004753-a24eb079-b222-4df3-bc59-d6b89a80f4fb.png)
+
+
+
 Ask your installer which slave-id's he configured for each of the inverters, and enter them as a comma-separated list in the `Slave IDs` field when installing the integration. Always start with the slave-id of the *master* inverter (typically 0).
 
 You can also retrieve the slave-id of each device as follows:
@@ -10,7 +14,6 @@ You can also retrieve the slave-id of each device as follows:
 - Navigate to the RS485_1 page to find the slave id as the 'COM Address':
 
 ![Screenshot_20220329-222702_SUN2000](https://user-images.githubusercontent.com/2150060/162908582-b1c2ab2c-8482-4509-9e6a-913d028d25b4.jpg)
-
 
 
 
