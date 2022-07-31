@@ -10,12 +10,11 @@ To use the direct serial connection, you need an "USB to RS485 converter". These
 
 ![usb-to-rs485](https://user-images.githubusercontent.com/2150060/179545465-9536045a-7fd8-4d2e-8678-ecd24f9eeb7c.jpg)
 
-Connect the RS485A1 and RS485B1 pins from the COM-port of your inverter to the two screw terminals of the USB-adapter. 
+Connect the RS485A1 and RS485B1 pins from the COM-port of your inverter via a twisted pair cable to the two screw terminals of the USB-adapter. A possible cable is a CAT5e cable where you use a pair of wires that is twisted together (for example blue and blue/white).
 
 In the case of SUN2000L-(2KTL-6KTL)-L1 inverters, these are pins 1 and 2 of the COM-port:
 
 ![sun2000l-com-port](https://user-images.githubusercontent.com/2150060/179545746-b598d637-ca14-4f7d-a4b7-297a897787e4.png)
-
 
 Consult the manual of your inverter to verify where these pins are located.
 
@@ -29,6 +28,18 @@ Use the 'Device Commissioning' function of the FusionSolar app to login on your 
 * Protocol type: `MODBUS`
 * Com address: `1`
 * RS485 Bus Frame capture: `1`
+
+
+#### Testing the serial connection
+
+If you are experiencing trouble with setting up the integration, you can test your serial connection by plugging the USB adapter in your laptop and using some software like [QModbus](https://sourceforge.net/projects/qmodmaster/) to verify that you can read some registers.
+
+Some combinations to try: 
+- register 30000, length 15
+- register 40000, length 2
+- register 43006, length 1
+
+![image](https://user-images.githubusercontent.com/2150060/181775662-52a922be-ab49-4b92-b6b4-abe1ab911c60.png)
 
 ## Network connection
 
