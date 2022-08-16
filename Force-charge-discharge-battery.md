@@ -1,6 +1,4 @@
-The integration offers multiple services that you can call to dynamically change the behavior of the battery:
-
-![image](https://user-images.githubusercontent.com/2150060/184826726-2436940e-2ee6-4a53-8839-3a82f879f1d8.png)
+The integration offers multiple [services](https://www.home-assistant.io/docs/scripts/service-calls/) that you can call to dynamically change the behavior of the battery:
 
 * `forcible_charge`: Forcible Charge 
 * `forcible_charge_soc`: Forcible Charge to a SoC level
