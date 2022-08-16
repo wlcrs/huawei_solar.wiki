@@ -1,10 +1,12 @@
 ## Overview
 
 This integration supports two connection modes to SUN2000 inverters:
-- [direct serial connection to the RS485A1 and RS485B1 pins of the COM port (**Recommended**)](#serial-connection)
+- direct serial connection to the RS485A1 and RS485B1 pins of the COM port (**Recommended**)
+  * [to an USB-port of your Home Assistant server](#serial-connection-to-usb-port)
+  * [to a Modbus RTU-to-TCP bridge device](#serial-connection-to-a-modbus-rtu-to-tcp-bridge) 
 - [network connection](#network-connection)
 
-## Serial connection
+## Serial connection to USB port
 
 To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://s.click.aliexpress.com/e/_DddQ7Ib) or [Amazon.de](https://amzn.to/3yJ9pCu).
 
@@ -40,6 +42,55 @@ Some combinations to try:
 - register 43006, length 1
 
 ![image](https://user-images.githubusercontent.com/2150060/181775662-52a922be-ab49-4b92-b6b4-abe1ab911c60.png)
+
+## Serial connection to a Modbus RTU-to-TCP bridge
+
+If your inverter is too far away from your Home Assistant server, you can opt for a Modbus RTU-to-TCP bridge like the Elfin-EW11 (available via [AliExpress](https://s.click.aliexpress.com/e/_DkXhJV9) and [Amazon.de](https://www.amazon.de/Serielles-Ger%C3%A4teserver-RJ45-Schnittstelle-drahtloses-Kommunikationsmodul/dp/B08Q5H8DFY?linkCode=ll1&tag=asho0f-21&linkId=c0ea0b2f9442ff84d41ecc6dc963735d)). This device will convert the *Modbus RTU* signal on the RS485A1 and RS485B1 pins of your inverter to a *Modbus TCP* signal which can be sent over your WiFi.
+
+### Hardware installation
+
+The EW11 green connector has four screw terminals:
+
+* A/B for RS485 communication (the two side inputs of the connector)
+* +/- for power input (DC, the two central inputs of the connector)
+
+![image](https://user-images.githubusercontent.com/2150060/184900493-909794e6-de5d-4d9b-b65d-8f93bb6d68ff.png)
+
+
+Wire the A/B screw terminals to the RS485A1/RS485B1 terminals of your inverter.
+
+For the power, you can leverage the USB-port on the inverter which is normally reserved for the optional SDongle. Take a spare USB-cable that you have lying around and cut it. Remove the shield protection (aluminium foil + braided copper wires + plastic film) over a length of 2-3 cm to reveal 4 wires: red, black, green and white. The black wire is the ground, the red wire is the +5V. Connect these to respectively the - (minus) and + (plus) screw terminals of the EW11. The green and white are for USB communication, which you do not need: you can cut these away, but make sure that no stray ends can contact each other (for example by not cutting them at the same position, but a few millimeters apart). To improve reliability and stability, it is advised to use solder/crimped terminal/thermoretractable protection on the cable ends that you feed into the screw terminals.
+
+![EW11 Screw Terminals closeup](https://user-images.githubusercontent.com/2150060/184899107-0e71c6ab-6712-482a-b10f-0f7fda7295c5.jpeg)
+
+Unscrew the dongle protection on the inverter, plug the USB A and this is it for the “wiring” side. The EW11A should boot (takes a few seconds) and advert an “EW11-xxxx” hotspot.
+
+![USB Connection into the SDongle USB port](https://user-images.githubusercontent.com/2150060/184899495-48525060-3e11-4b4c-a0f6-619248a122dd.jpeg)
+
+Affix the EW11 dongle somewhere to create a nice end result:
+
+![Device Placement](https://user-images.githubusercontent.com/2150060/184902815-525e00a9-7764-48a8-839f-785c5ac66a86.jpeg)
+
+
+
+### EW11 software configuration
+
+Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. Login and password are both `admin`.
+
+Go to the *Serial port settings* and change the baud rate to 9600[^1] (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
+Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
+Go to the *System settings*, change the password to a password of your choice. On the same page, change the WiFi mode to STA, type the SSID of your WiFi router in STS SSID and the WiFi password as the STA KEY. Under *Network Information* you can switch of the DHCP to set a fixed IP-address to the device. Optionally change the WAN DNS to 1.1.1.1 to stop the device from using it's Chinese default DNS server (1.1.1.1 is CloudFlare DNS, 8.8.8.8 if you prefer Google). Press Submit.
+
+Go to *Others* to reboot (reset) the device, so that it connects to your home WiFi. If you didn't set the IP-address to something static, you'll need to retrieve the IP-address assigned to the device from your network router. The device announces itself very clearly as “EW11” from “Shanghai High-Flying Electronics Technology Ltd”.
+
+### Configuration of the Home Assistant Integration.
+
+When installing the integration:
+- Select *Network*
+- Give the IP address you set (or found) above. The default port for the device is 8899, use 1 for the Slave ID.
+
+This method allows you to use "Elevated Permissions" without needing to login.
+
 
 ## Network connection
 
@@ -156,4 +207,6 @@ Before continuing with the setup of the integration, you should test whether you
 A successful test looks like this:
 
 ![image](https://user-images.githubusercontent.com/2150060/160777884-3c5171e2-7818-4870-b9de-240c20da9216.png)
+
+[^1]: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
 
