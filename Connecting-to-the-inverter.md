@@ -138,13 +138,13 @@ Some devices marketed as WLAN Repeaters can also be configured in 'client mode',
 
 For example: [TP-link TL-WR802N: Configure the Router in Client Mode](https://www.tp-link.com/us/user-guides/tl-wr802n_v4/chapter-8-configure-the-router-in-client-mode#ug-sub-title-6)
 
-After setting up your WLAN device in 'client mode', you need to add a static route on your home network router to `192.168.200.0/24` via that WLAN bridge. Otherwise the devices in your network won't know how to reach the inverter subnet.
+After setting up your WLAN device in 'client mode', you need to either add a DNAT firewall rule on the WLAN bridge to direct all incoming traffic on port 6607 to the inverter IP (192.168.200.1) on port 6607, or add a static route on your home network router to `192.168.200.0/24` via that WLAN bridge. Otherwise the devices in your network won't know how to reach the inverter subnet.
 
-**Note:** Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. You'll need to re-evalute your network setup in that case.
+**Note:** Not every home router allows you to add static routes. For example: the router provided by your ISP might not expose this advanced feature. Use the DNAT approach in this case.
 
 #### Using OpenWRT
 
-Below you can find the relevant parts of some config files that create a bridge between your home network and the inverter AP. The latter is put into a separate `sun` firewall zone, and all traffic between `lan` and `sun` is allowed for the moment. You're welcome to contribute a more strict set of firewall rules to this guide.
+Below you can find the relevant parts of some config files that create a bridge between your home network and the inverter AP. The latter is put into a separate `sun` firewall zone. We add a DNAT firewall rule that forwards all incoming traffic on the WLAN bridge to the Modbus TCP-port on the inverter.
 
 This config can be achieved through the LUCI Web-GUI, but is spread across multiple pages and tabs.
 
@@ -182,18 +182,17 @@ config zone
         option masq '1'
         option network 'wlan'
 
-config forwarding
-        option dest 'sun'
+config redirect
+        option name 'SUN2000'
+        option target 'DNAT'
         option src 'lan'
+        option src_dport '6607'
+        option dest 'sun'
+        option dest_ip '192.168.200.1'
+        option dest_port '6607'
+        list proto 'tcp'
 
-config forwarding
-        option dest 'lan'
-        option src 'sun'
 ```
-
-
-**Note:** this guide assumes that you are using the OpenWRT-device as your home network router. If this is not the case, you'll need to add an extra route to the `192.168.200.0/24` subnet in your router. This may not be possible if you are using a locked-down device provided by your ISP. Alternatively, you can add some iptables-rules to work around this (please add these to this wiki-guide if you choose to use this solution!)
-
 
 #### Using DD-WRT
 
