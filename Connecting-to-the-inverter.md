@@ -78,7 +78,7 @@ Go to the *Serial port settings* and change the baud rate to 9600[^1] (leave the
 
 Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
 
-Go to the *System settings*, change the password to a password of your choice. On the same page, change the WiFi mode to STA, type the SSID of your WiFi router in STS SSID and the WiFi password as the STA KEY. Under *Network Information* you can switch of the DHCP to set a fixed IP-address to the device. Optionally change the WAN DNS to 1.1.1.1 to stop the device from using it's Chinese default DNS server (1.1.1.1 is CloudFlare DNS, 8.8.8.8 if you prefer Google). Press Submit.
+Go to the *System settings*, change the password to a password of your choice. On the same page, change the WiFi mode to STA, type the SSID of your WiFi router in *STA SSID* and the WiFi password as the *STA KEY*. Under *Network Information* you can switch of the DHCP to set a fixed IP-address to the device. Optionally change the WAN DNS to 1.1.1.1 to stop the device from using it's Chinese default DNS server (1.1.1.1 is CloudFlare DNS, 8.8.8.8 if you prefer Google). Press Submit.
 
 Go to *Others* to reboot (reset) the device, so that it connects to your home WiFi. If you didn't set the IP-address to something static, you'll need to retrieve the IP-address assigned to the device from your network router. The device announces itself very clearly as “EW11” from “Shanghai High-Flying Electronics Technology Ltd”.
 
