@@ -54,9 +54,6 @@ The EW11 green connector has four screw terminals:
 * A/B for RS485 communication (the two side inputs of the connector)
 * +/- for power input (DC, the two central inputs of the connector)
 
-![image](https://user-images.githubusercontent.com/2150060/184900493-909794e6-de5d-4d9b-b65d-8f93bb6d68ff.png)
-
-
 Wire the A/B screw terminals to the RS485A1/RS485B1 terminals of your inverter.
 
 For the power, you can leverage the USB-port on the inverter which is normally reserved for the optional SDongle. Take a spare USB-cable that you have lying around and cut it. Remove the shield protection (aluminium foil + braided copper wires + plastic film) over a length of 2-3 cm to reveal 4 wires: red, black, green and white. The black wire is the ground, the red wire is the +5V. Connect these to respectively the - (minus) and + (plus) screw terminals of the EW11. The green and white are for USB communication, which you do not need: you can cut these away, but make sure that no stray ends can contact each other (for example by not cutting them at the same position, but a few millimeters apart). To improve reliability and stability, it is advised to use solder/crimped terminal/thermoretractable protection on the cable ends that you feed into the screw terminals.
