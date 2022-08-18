@@ -74,7 +74,7 @@ Affix the EW11 dongle somewhere to create a nice end result:
 
 Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. Login and password are both `admin`.
 
-Go to the *Serial port settings* and change the baud rate to 9600<sup>[1](#baudrate)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
+Go to the *Serial port settings* and change the baud rate to 9600<sup>[†](#baudrate)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
 
 Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
 
@@ -101,7 +101,7 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 
   Important notes:
 
-  - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf) or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
+  - Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
 );
   - Huawei has disabled this port completely in recent firmware versions when you are not using a dongle (eg. 192.168.1.195 in the example *without dongle* below will not work anymore)
 
@@ -208,5 +208,6 @@ A successful test looks like this:
 
 ## Footnotes
 
-<a name="baudrate">1</a>: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
+<a name="baudrate">†</a>: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
 
+<a name="modbus-enable">‡</a>: When the setting in step 8 is not available, your installer needs to login onto FusionSolar Web and enable this in the settings ([screenshot of how to do this](https://user-images.githubusercontent.com/2150060/185344112-0ce90bae-46ca-49a3-a589-0d671e264961.jpg))
