@@ -74,7 +74,7 @@ Affix the EW11 dongle somewhere to create a nice end result:
 
 Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. Login and password are both `admin`.
 
-Go to the *Serial port settings* and change the baud rate to 9600[^1] (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
+Go to the *Serial port settings* and change the baud rate to 9600<sup>[1](#myfootnote1)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
 
 Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
 
@@ -206,5 +206,7 @@ A successful test looks like this:
 
 ![image](https://user-images.githubusercontent.com/2150060/160777884-3c5171e2-7818-4870-b9de-240c20da9216.png)
 
-[^1]: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
+## Footnotes
+
+<a name="baudrate">1</a>: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
 
