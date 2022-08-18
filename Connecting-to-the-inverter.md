@@ -74,7 +74,7 @@ Affix the EW11 dongle somewhere to create a nice end result:
 
 Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. Login and password are both `admin`.
 
-Go to the *Serial port settings* and change the baud rate to 9600<sup>[1](#myfootnote1)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
+Go to the *Serial port settings* and change the baud rate to 9600<sup>[1](#baudrate)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
 
 Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
 
