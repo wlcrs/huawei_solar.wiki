@@ -8,7 +8,9 @@ The integration offers multiple [services](https://www.home-assistant.io/docs/sc
 
 ## Forcible Charge
 
-This allows you to forcibly charge your battery for a given duration or to a given SoC level of your battery. While a forcible charge is active, it will direct all power received from the solar panels to your battery instead of covering your home electricity usage. If the "Charge from grid" toggle is set, it will also draw power from the grid until the given charge power level is reached.
+This allows you to forcibly charge your battery for a given duration or to a given SoC level of your battery. While a forcible charge is active, it will direct all power received from the solar panels to your battery instead of covering your home electricity usage. 
+
+If the "Charge from grid" toggle is set, it will also draw power from the grid until the given charge power level is reached.
 
 ## Forcible Discharge
 
