@@ -1,10 +1,12 @@
 ## Overview
 
 This integration supports two connection modes to SUN2000 inverters:
-- direct serial connection to the RS485A1 and RS485B1 pins of the COM port (**Recommended**)
+- direct serial connection to the RS485A1 and RS485B1 pins of the COM port
   * [to an USB-port of your Home Assistant server](#serial-connection-to-usb-port)
   * [to a Modbus RTU-to-TCP bridge device](#serial-connection-to-a-modbus-rtu-to-tcp-bridge) 
 - [network connection](#network-connection)
+
+⚠ **Warning**: The SDongleA-05 dongle interferes with devices connected to the RS485A1 and RS485B1 pins on the inverter. If your inverter has such a dongle installed, we recommend connecting to the Modbus-TCP port exposed by that dongle instead. ⚠
 
 ## Serial connection to USB port
 
