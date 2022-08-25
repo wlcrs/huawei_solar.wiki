@@ -97,7 +97,9 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
-* **Preferred option**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 502 (for older firmware versions) or port 6607 (for firmware versions starting from December 2021). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
+* **Preferred option with a dongle**: Connect to the Modbus TCP port exposed by your dongle on your home network.
+
+* **Preferred option without a dongle**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
 
 * **Deprecated option (does not work anymore in firmware versions starting from December 2021)**: Port 502 of the IP with which your inverter and/or dongle is connected to your home network. In the example diagrams below, this would be either port 192.168.1.195 or 192.168.1.196
 
@@ -109,16 +111,16 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 
 **With Dongle**
 
-![image](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)
+![connecting with a dongle](https://user-images.githubusercontent.com/2150060/186599647-0fccf22c-30d3-4510-a83c-b93ebeb65e3e.png)
 
 **Without Dongle**
 
-![image](https://user-images.githubusercontent.com/2150060/158995073-f50ce980-71d4-4c70-996d-1a7d82729442.png)
+![connecting without a dongle](https://user-images.githubusercontent.com/2150060/158995073-f50ce980-71d4-4c70-996d-1a7d82729442.png)
 
 
 ### Getting connectivity between HA on your home network and the inverter AP
 
-To get connectivity between your Home Assistant server on your home network and the `192.168.200.1` you need to setup a wireless network bridge to the inverter AP. This requires sufficient network knowledge with regards to routing, firewalling, etc!
+To get connectivity between your Home Assistant server on your home network and the `192.168.200.1` IP exposed via the `SUN2000-<serial_no>` wifi you need to setup a wireless network bridge to the inverter AP. This requires sufficient network knowledge with regards to routing, firewalling, etc!
 
 #### Using a WiFi USB stick on your HA server
 
