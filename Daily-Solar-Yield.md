@@ -29,7 +29,7 @@ This approach overestimates the actual yield, as it does not take into account t
   state_class: measurement
   state: >-
     {% set inverter_rating = 3000 %} # adjust this value to the rated power of your inverter
-    {% set inpower = states('sensor.input_power')|float(0) %}
+    {% set inpower = states('sensor.inverter_input_power')|float(0) %}
     {% if inpower < (inverter_rating*0.1) %}
       {{ inpower * 0.90 }}
     {% elif inpower < (inverter_rating*0.2) %}  
