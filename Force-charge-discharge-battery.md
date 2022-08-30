@@ -14,7 +14,7 @@ If the "Charge from grid" toggle is set, it will also draw power from the grid u
 
 ## Forcible Discharge
 
-This allows you to forcibly charge your battery for a given duration or to a given SoC level of your battery. This forces the inverter to inject more power to the AC-side than your home electricity usage, which will consequently be pushed onto the grid.
+This allows you to forcibly discharge your battery for a given duration or to a given SoC level of your battery. This forces the inverter to inject more power to the AC-side than your home electricity usage, which will consequently be pushed onto the grid.
 
 ## Stop Forcible charge or discharge
 
