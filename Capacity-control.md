@@ -32,6 +32,8 @@ Make sure that you have updated your battery firmware to a recent version (at le
 
    ![Capacity control periods extra attributes](https://user-images.githubusercontent.com/2150060/209535679-8207d14b-2201-426c-918a-4c8e0f5cb35f.png)
 
+4. Enable capacity control by selecting 'Active capacity control' from the 'Capacity control mode' dropdown menu.
+
 ## Interaction with FusionSolar
 
 It is also possible to set these values through the FusionSolar app ('Devices' -> 'Connected devices' -> 'Battery' -> Three dots '...' in upper right corner -> 'Parameter settings'). 
