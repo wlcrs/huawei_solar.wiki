@@ -97,14 +97,13 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
-* **Preferred option with a dongle**: Connect to the Modbus TCP port exposed by your dongle on your home network.
+* With firmware versions released in Q4 of 2022 it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commisioning" part of the FusionSolar App. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it). This will open port 6607. Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
+
+* Connect to the Modbus TCP port exposed by your dongle on your home network.
 
   *Note*: Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
 
-* **Preferred option without a dongle**: Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
-
-* **Deprecated option (does not work anymore in firmware versions starting from December 2021)**: Port 502 of the IP with which your inverter is connected to your home network. In the example diagram 'Without Dongle' below, this would be port 192.168.1.195.
-
+* Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
 
 **With Dongle**
 
