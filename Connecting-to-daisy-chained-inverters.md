@@ -23,5 +23,21 @@ You can also retrieve the slave-id of each device as follows:
 
 ![Screenshot_20220329-222702_SUN2000](https://user-images.githubusercontent.com/2150060/162908582-b1c2ab2c-8482-4509-9e6a-913d028d25b4.jpg)
 
+Once you have the installation setup you might want to get combined values for all of the inverters creation / consumption.  An example to support 3 inverters and batteries below is by adding the below to ``configuration.yaml`` ensuring ``sensor`` is not duplicated.
 
+```
+sensor:
+  - platform: template
+    sensors:
+      solargeneration:
+        unit_of_measurement: "W"
+        value_template: "{{ (states('sensor.inverter_input_power_1') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
+      solarbattery:
+        unit_of_measurement: "%"
+        value_template: "{{ (((states('sensor.battery_state_of_capacity_1') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
+      solarbatterydischarge:
+        unit_of_measurement: "W"
+        value_template: "{{ (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
+```
 
+You might want to change the ``solargeneration`` et al values to something that matches your Home Assistant sensor naming convention.
