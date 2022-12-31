@@ -13,41 +13,49 @@ By 'Daily Solar Yield' we mean the yield of your solar panels, minus any efficie
 A simple approach is to take the Riemann sum from the 'Active Power' sensor:
 
 ```
-- platform: integration
-  source: sensor.active_power
-  name: active_power_riemann
-  round: 3
+sensor:
+  - platform: integration
+    source: sensor.active_power
+    name: active_power_riemann
+    round: 3
 ```
 
 This approach overestimates the actual yield, as it does not take into account the efficiency losses of the inverter. The following [solution](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/1483?u=wlcrs) was found to approach the real 'Daily Solar Yield' much better:
 
 ```
-- name: "input_power_with_efficiency_loss"
-  unique_id: "input_power_with_efficiency_loss"
-  unit_of_measurement: "W"
-  device_class: power
-  state_class: measurement
-  state: >-
-    {% set inverter_rating = 3000 %} {# adjust this value to the rated power of your inverter #}
-    {% set inpower = states('sensor.inverter_input_power')|float(0) %}
-    {% if inpower < (inverter_rating*0.1) %}
-      {{ inpower * 0.90 }}
-    {% elif inpower < (inverter_rating*0.2) %}  
-      {{ inpower * 0.95 }}
-    {% else %}
-      {{ inpower * 0.98 }}
-    {% endif %}
+template:
+  - sensor:
+    - name: "input_power_with_efficiency_loss"
+      unique_id: "input_power_with_efficiency_loss"
+      unit_of_measurement: "W"
+      device_class: power
+      state_class: measurement
+      state: >-
+        {% set inverter_rating = 3000 %} {# adjust this value to the rated power of your inverter #}
+        {% set inpower = states('sensor.inverter_input_power')|float(0) %}
+        {% if inpower < (inverter_rating*0.1) %}
+          {{ inpower * 0.90 }}
+        {% elif inpower < (inverter_rating*0.2) %}  
+          {{ inpower * 0.95 }}
+        {% else %}
+          {{ inpower * 0.98 }}
+        {% endif %}
 ```
 
 The values above were derived from the inverter datasheet, which features the following graph:
 
 ![image](https://user-images.githubusercontent.com/2150060/161748272-9cbf0f6a-3a93-4fa4-8355-0f7d539e7566.png)
 
+The `inverter_rating` can be derived from the model name of your inverter. Eg. the "SUN2000-**3**KTL-M1" can output 3000W, whereas the "SUN2000-**10**KTL-M1" can output 10000W. 
+
 Now you can use this adjusted value to get a better Riemann sum:
 
 ```
-- platform: integration
-  source: sensor.input_power_with_efficiency_loss
-  name: solar_energy_riemann
-  round: 3
+sensor:
+  - platform: integration
+    source: sensor.input_power_with_efficiency_loss
+    name: solar_energy_riemann
+    round: 3
 ```
+
+The snippets should be added to your `configuration.yaml` file. If you already have `template` or `sensor` sections, then add the content to the relevant section, without the first line, e.g. without `sensor:` or `template:`.
