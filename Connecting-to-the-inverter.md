@@ -97,7 +97,7 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
-* With firmware versions released in Q4 of 2022 it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commisioning" part of the FusionSolar App. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it). This will open port 6607. Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
+* With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commisioning" part of the FusionSolar App. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607. Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
 
 * Connect to the Modbus TCP port exposed by your dongle on your home network.
 
