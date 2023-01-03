@@ -17,3 +17,4 @@
 | SUN2000 | SUN2000-6KTL-L1 | V200R001C00SPC107 | No | No | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 0 | Inverter's internal wifi connection. |
 | SUN2000 | SUN2000-6KTL-L1 | V200R001C00SPC125 | No | No | [Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 | Update from SPC107 to SCP125 closed all ports on internal wifi. Hotspot works, bridged to that. |
 | SUN2000 | SUN2000-5KTL-L1 | V100R001C00SPC124 | SDongleA-05 | V100R001C00SPC125 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1,16 | Second Inverter SUN2000-3.68KTL-L1 (Slave 16), Dongle Ethernet via home network |
+| SUN2000 | SUN2000-4KTL-L1 | V200R001C00SPC125 | No | No | Option A | 6607 | 0 | Inverter internal wifi connected to rasp
