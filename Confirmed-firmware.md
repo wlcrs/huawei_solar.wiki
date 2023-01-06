@@ -2,6 +2,7 @@
 
 | Inverter series | Inverter model | Firmware | Smart Dongle | Firmware | Connection mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SUN2000 | SUN2000-6KTL-M0 | V100R001C00SPC148 | SDongleA-05 | V100R001C00SPC123 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) over FE | 502 | 1 | Tested on 1.2.0b7 |
 | SUN2000MA | SUN2000-10KTL-M0 | V100R001C00SPC141 | SDongleA-05 | V100R001C00SPC126 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 |  |
 | SUN2000 | SUN2000-5KTL-M1 | V100R001C00SPC141 | SDongleA | V100R001C00SPC126 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | FE Lan connection  |
 | SUN2000 | SUN2000-17KTL-M2 | V100R001C00SPC141 | SDongleA-05 | V100R001C00SPC127 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle WiFi connection  |
