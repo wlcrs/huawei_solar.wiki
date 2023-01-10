@@ -18,7 +18,7 @@ On the other hand, manual installation is a bit faster and easier and does not r
 
 ## Using Home Assistant Community Store
 1. Install the _Home Assistant Community Store_ (HACS)
-       Detailed instructions can be found on the HACS website:
+       Detailed instructions can be found on the [HACS website](https://hacs.xyz):
         * [Video instructions](https://www.youtube.com/watch?v=QPXxMSV3BUY)
         * [Written instructions](https://hacs.xyz/docs/setup/prerequisites)
 1. Restart HA
@@ -61,9 +61,9 @@ First you need to get an SSH connection to the server. Depending on you installa
 Once you connected to the right SSH, run the following lines:
 ```bash
 cd custom_components
-mkdir huawei_solar
-cd huawei_solar
-wget -qO- https://github.com/wlcrs/huawei_solar/archive/refs/heads/main.zip | bsdtar -xvf-
+wget -qO- https://github.com/wlcrs/huawei_solar/archive/refs/heads/main.zip
+unzip main.zip
+rm main.zip
 ```
 <details><summary>Click here if `CTRL+V` is not working for you</summary>
 
