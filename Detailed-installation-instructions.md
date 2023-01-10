@@ -28,8 +28,9 @@ On the other hand, manual installation is a bit faster and easier and does not r
 1. Click download
 
 ## Manual installation
+For this, you need to place the contents of this repository in the `custom_components/huawei_solar` folder.
 
-First you need to get an SSH connection to the server. Depending on you installation method, that can be achieved in different ways. Click on your case below:
+To achieve this, first get an SSH connection to the server and go to the right location. Depending on you installation method, that can be achieved in different ways. Click on your case below for instructions:
 
 <details><summary>OS/Supervised</summary>
 
