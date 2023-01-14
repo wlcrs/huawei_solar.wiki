@@ -17,10 +17,9 @@ Using HACS has the advantage that it can automatically update this integration i
 On the other hand, manual installation is a bit faster and easier and does not require additional dependencies.
 
 ## Using Home Assistant Community Store
-1. Install the _Home Assistant Community Store_ (HACS)
-       Detailed instructions can be found on the [HACS website](https://hacs.xyz):
-        * [Video instructions](https://www.youtube.com/watch?v=QPXxMSV3BUY)
-        * [Written instructions](https://hacs.xyz/docs/setup/prerequisites)
+1. Install the _Home Assistant Community Store_ (HACS). Detailed instructions can be found on the [HACS website](https://hacs.xyz):
+    * [Video instructions](https://www.youtube.com/watch?v=QPXxMSV3BUY)
+    * [Written instructions](https://hacs.xyz/docs/setup/prerequisites)
 1. Restart HA
 1. Select HACS on the left side
 1. Click the button `` in the bottom right corner
