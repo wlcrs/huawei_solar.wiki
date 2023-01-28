@@ -22,8 +22,9 @@ On the other hand, manual installation is a bit faster and easier and does not r
     * [Written instructions](https://hacs.xyz/docs/setup/prerequisites)
 1. Restart HA
 1. Select HACS on the left side
-1. Click the button `` in the bottom right corner
-1. Search for Huawei Solar
+1. Select "Integrations"
+1. Click the button `+ EXPLORE & DOWNLOAD REPOSITORIES` in the bottom right corner
+1. Search for `Huawei Solar`
 1. Click download
 
 ## Manual installation
