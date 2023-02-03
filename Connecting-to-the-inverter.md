@@ -206,6 +206,10 @@ A successful test looks like this:
 
 ![image](https://user-images.githubusercontent.com/2150060/160777884-3c5171e2-7818-4870-b9de-240c20da9216.png)
 
+## Troubleshooting sporadic Dongle-disconnects
+
+If you are connecing to the inverter via the Dongle connected to your home network (option B) and have the problem of sporadic but somewhat regular disconnects of about 30 minutes: the solution is to completely restarting the inverter by first turning off DC power and then AC power.
+
 ## Footnotes
 
 <a name="baudrate">†</a>: It is possible to use a different baud-rate, but this needs to be set both via the FusionSolar Device Commissioning settings and in the Elfin EW11 settings.
