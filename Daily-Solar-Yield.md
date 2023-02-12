@@ -10,6 +10,8 @@ However, this simple computation can mean that the input yield value decreases s
 
 By 'Daily Solar Yield' we mean the yield of your solar panels, minus any efficiency losses by the inverter.
 
+### A Simple Approach
+
 A simple approach is to take the Riemann sum from the 'Active Power' sensor:
 
 ```yaml
@@ -20,7 +22,13 @@ sensor:
     round: 3
 ```
 
-This approach overestimates the actual yield, as it does not take into account the efficiency losses of the inverter. The following [solution](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/1483?u=wlcrs) was found to approach the real 'Daily Solar Yield' much better:
+While this approach is very easy to implement and understand, this approach overestimates the actual yield, as it does not take into account the efficiency losses of the inverter. Look to the next section for a better approach.
+
+### A Better Approach 
+
+A better approach is to take into account the efficiency loss in the inverter. 
+
+The following [solution](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/1483?u=wlcrs) was found to approach the real 'Daily Solar Yield' much better. It works by first defining a sensor that takes into account the efficiency loss of the inverter, *then* defining a simple Riemann integration sensor, similar to the previous section, that utilises the sensor with efficiency loss:
 
 ```yaml
 template:
