@@ -26,3 +26,4 @@
 | SUN2000 | SUN2000-4KTL-L1 | V200R001C00SPC127 | NO | NO |NO dongle | 6607 | 0 | Inverter internal wifi connected to rasp
 images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) over FE | 502 | 1 | Tested on 1.2.0b7 |
 | SUN2000MA | SUN2000-10KTL-M1 | V100R001C00SPC150 | SDongleA-05 | V100R001C00SPC133 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 2 | Replaced Inverter with old setting, SlaveID incremented, was 1 before |
+| SUN2000 | SUN2000L-5KTL-L1 | V200R001C00SPC125 | NO | No | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 | Battery and meter were also detected |
