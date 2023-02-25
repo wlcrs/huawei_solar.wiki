@@ -75,12 +75,12 @@ series:
       duration: 15m
     show:
       in_header: true
-  - entity: sensor.charge_discharge_power
+  - entity: sensor.battery_charge_discharge_power
     name: Battery Charge
     transform: return Math.max(0,x);
     color: darkgreen
     yaxis_id: watts
-  - entity: sensor.charge_discharge_power
+  - entity: sensor.battery_charge_discharge_power
     name: Battery Discharge
     color: '#800080'
     transform: return -Math.min(0,x);
@@ -96,5 +96,4 @@ yaxis:
     show: true
     decimals: 0
     align_to: 250
-
 ```
