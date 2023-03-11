@@ -2,6 +2,7 @@
 
 | Inverter series | Inverter model | Firmware | Smart Dongle | Firmware | Connection mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SUN2000 | SUN2000-15KTL-M2 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC125| Option A | 6607 | 0 |WIFI on remote instance of HA connected via www.github.com/custom-components/remote_homeassistant|
 | SUN2000 | SUN2000-12KTL-M2 | V100R001C00SPC150 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 1 |Dongle WiFi via home network|
 | SUN2000 | SUN2000-8KTL-M1 | V100R001C00SPC148 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 1 |Dongle WiFi via home network|
 | SUN2000 | SUN2000-5KTL-M1 | V100R001C00SPC148 | SDongleA-05 | V100R001C00SPC130 | Option B | 502 | 1 | Dongle MAC added static in router |
