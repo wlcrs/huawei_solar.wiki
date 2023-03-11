@@ -132,7 +132,8 @@ Before you scan for Access Points and establish a connection to your inverter's 
 
 #### Using a dedicated WLAN Bridge
 
-This approach is recommended when your Home Assistant server is positioned too far from the inverter to connect to it's WiFi. It requires a good understanding of IP routing and suitable hardware.
+This approach is recommended when your Home Assistant server is positioned too far from the inverter to connect to it's WiFi. If done using a dedicated device, this requires a good understanding of IP routing and suitable hardware. 
+A much easier way to get a WLAN bridge is using a second instance of Home Assistant on a separate Raspberry Pi connected to the "master" Home Assistant server via Remote Home Assistant (https://github.com/custom-components/remote_homeassistant). Essentially, you install this component on both instances, connect the new remote instance to your network using an ethernet cable and configure WLAN on this remote instance to connect to the AP of the inverter (SSID and password are printed on the sticker on the inverter). Then install huawei_solar on the remote instance and configure the Remote Home Assistant integration on the master to read the entities that you are interested in.
 
 Some devices marketed as WLAN Repeaters can also be configured in 'client mode', which creates a bridge between your home netwerk and inverter WiFi.
 
