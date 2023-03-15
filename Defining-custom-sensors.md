@@ -14,7 +14,7 @@ If the sensor you want is not listed, but you found a relevant register in the "
 
 ## Steps for creating your own custom sensors
 
-1. Check [register_names.py](https://gitlab.com/Emilv2/huawei-solar/-/blob/master/src/huawei_solar/register_names.py) and/or [registers.py](https://gitlab.com/Emilv2/huawei-solar/-/blob/master/src/huawei_solar/registers.py) to see if the register you want to read is supported by the underlying `huawei-solar` library. Is the register you want missing? Then please submit a PR against the library.
+1. Check [register_names.py](https://gitlab.com/Emilv2/huawei-solar/-/blob/master/src/huawei_solar/register_names.py) and/or [registers.py](https://gitlab.com/Emilv2/huawei-solar/-/blob/master/src/huawei_solar/registers.py) to see if the register you want to read is supported by the underlying `huawei-solar` library. Is the register you want missing? Then please submit a PR against the library (cfr. [example commit with new register definitions](https://gitlab.com/Emilv2/huawei-solar/-/commit/86f08cbbb5d055e6e59035524a120746459c8b05))
 
 1. Apply the changes found in the branch [`user-defined-extra-sensors`](https://github.com/wlcrs/huawei_solar/tree/user-defined-extra-sensors) to the file `sensor.py`: [diff of changes in `user-defined-extra-sensors`](https://github.com/wlcrs/huawei_solar/compare/c023168..user-defined-extra-sensors)
 
