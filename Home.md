@@ -17,3 +17,7 @@ If your installation includes a battery, you'll want to read some more informati
 - [Daily Solar Yield](https://github.com/wlcrs/huawei_solar/wiki/Daily-Solar-Yield): how to create a template sensor with the Solar Yield which comes close to the numbers reported in FusionSolar.
 - [Force Charge/Discharge Battery](https://github.com/wlcrs/huawei_solar/wiki/Force-charge-discharge-battery): information on the HA *services* made available by this integration to influence how your battery operates.
 - [Capacity Control](https://github.com/wlcrs/huawei_solar/wiki/Capacity-control): information on how to enable and correctly set the Capacity control features of a LUNA2000 battery
+
+## Advanced subjects
+
+- [Defining custom sensors](https://github.com/wlcrs/huawei_solar/wiki/Defining-custom-sensors)
