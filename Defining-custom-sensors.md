@@ -1,5 +1,7 @@
 This integration ships with already a lot of sensors by default. Some of the less popular sensors are disabled by default, but can be enabled by going to the settings page of the relevant device, clicking on `+XX entities not shown`, clicking in the relevant sensor and then clicking `Enable` in the settings window.
 
+The sensors made available by this integration were chosen because of their relevance and because of technical feasibility (limiting the number of requests sent to  the inverter on each update). We are on the limit of the number of registers that we can reliably read without overloading the inverter, and will thus not be adding any new registers to the default selection.
+
 If the sensor you want is not listed, but you found a relevant register in the "Huawei Solar Modbus Definitions" PDF file, you can choose to add the sensor yourself by editing the `sensor.py` file from this integration.
 
 ## Warning
