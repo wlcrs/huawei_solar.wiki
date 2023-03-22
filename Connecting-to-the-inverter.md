@@ -97,19 +97,26 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
-* With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commisioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607. Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
+### Via with which the inverter is directly connected to your home network
 
-* Connect to the Modbus TCP port exposed by your dongle on your home network.
+With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. 
 
-  *Note*: Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
+You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607. 
 
-* Connect to the inverter AP (`SUN2000-<serial_no>` wifi). On 192.168.200.1 port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). This is the way the "Device Commisioning" part of the FusionSolar app connects to the inverter and is the most reliable.
+Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
 
-**With Dongle**
+### Connect to the Modbus TCP port exposed by your dongle on your home network
+
+Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
+
+⚠**Note**⚠: when the dongle is unable to connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
+
 
 ![connecting with a dongle](https://user-images.githubusercontent.com/2150060/186599647-0fccf22c-30d3-4510-a83c-b93ebeb65e3e.png)
 
-**Without Dongle**
+### Connect to the inverter AP (`SUN2000-<serial_no>` wifi)
+
+On 192.168.200.1 port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). This is the way the "Device Commissioning" part of the FusionSolar app connects to the inverter and is the most reliable.
 
 ![connecting without a dongle](https://user-images.githubusercontent.com/2150060/158995073-f50ce980-71d4-4c70-996d-1a7d82729442.png)
 
