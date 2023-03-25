@@ -102,6 +102,8 @@ yaxis:
 
 ![Tesla Style Solar Power Card](https://user-images.githubusercontent.com/2150060/227722775-84014a56-bad9-4521-97f5-324162cfcda3.png)
 
+**Source**:
+
 Some extra template sensors are needed that compute the necessary values. The inverter efficiency is ignored, so they are not 100% accurate.
 
 ```
@@ -199,7 +201,7 @@ template:
         {% endif %}
 ```
 
-
+With these extra template sensors, you can define the [Tesla Style power card](https://github.com/reptilex/tesla-style-solar-power-card) as follows:
 ```
   - type: custom:tesla-style-solar-power-card
     name: Energy Flows
