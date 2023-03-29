@@ -47,9 +47,15 @@ Some combinations to try:
 
 ## Serial connection to a Modbus RTU-to-TCP bridge
 
-If your inverter is too far away from your Home Assistant server, you can opt for a Modbus RTU-to-TCP bridge like the Elfin-EW11 (available via [AliExpress](https://s.click.aliexpress.com/e/_DkXhJV9) and [Amazon.de](https://www.amazon.de/Serielles-Ger%C3%A4teserver-RJ45-Schnittstelle-drahtloses-Kommunikationsmodul/dp/B08Q5H8DFY?linkCode=ll1&tag=asho0f-21&linkId=c0ea0b2f9442ff84d41ecc6dc963735d)). This device will convert the *Modbus RTU* signal on the RS485A1 and RS485B1 pins of your inverter to a *Modbus TCP* signal which can be sent over your WiFi.
+If your inverter is too far away from your Home Assistant server, you can opt for a Modbus RTU-to-TCP bridge to convert the *Modbus RTU* signal on the RS485A1 and RS485B1 pins of your inverter to a *Modbus TCP* signal which can be sent over your home network. Some options:
+- Via WiFi: the Elfin-EW11 (available via [AliExpress](https://s.click.aliexpress.com/e/_DkXhJV9) and [Amazon.de](https://www.amazon.de/Serielles-Ger%C3%A4teserver-RJ45-Schnittstelle-drahtloses-Kommunikationsmodul/dp/B08Q5H8DFY?linkCode=ll1&tag=asho0f-21&linkId=c0ea0b2f9442ff84d41ecc6dc963735d))
+- Via Ethernet on DIN-rail: the Protoss-PE11 (available via [AliExpress](https://s.click.aliexpress.com/e/_DD0yTJx) and [Amazon.de](https://www.amazon.de/RS485-zu-Ethernet-Seriell-Server-Router-zur-Schienenmontage-100-240VAC-PE11-H/dp/B09JC8G1P6?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3LZ9XM59ZN22Q&keywords=protoss-pe11&qid=1680078876&sprefix=protoss-pe11%2Caps%2C78&sr=8-1&linkCode=ll1&tag=asho0f-21&linkId=b81c5bf233491e79a70d29bc07cc769e&language=de_DE&ref_=as_li_ss_tl))
+- Via 2.4Ghz WiFi on DIN-rail: the Protoss-PW11 (available via [AliExpress](https://s.click.aliexpress.com/e/_DD0yTJx) and [Amazon.de](https://www.amazon.de/PW11-H-Ethernet-WebSocket-Protocol-SmartLink/dp/B095X1WKYT?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1RV8DOOSR2RRH&keywords=pw11&qid=1680079286&sprefix=pw11%2Caps%2C80&sr=8-4&linkCode=ll1&tag=asho0f-21&linkId=5109718e83d9a8b3cfa45fdb367cb229&language=de_DE&ref_=as_li_ss_tl))
+- Via 2.4Ghz and 5Ghz WiFi on DIN-rail: the Protos-PW31B (available via [AliExpress](https://s.click.aliexpress.com/e/_DD0yTJx))
 
 ### Hardware installation
+
+The instructions in these section are specific for the Elfin EW11. Refer to the manual of the Protoss devices for analog instructions.
 
 The EW11 green connector has four screw terminals:
 
@@ -70,17 +76,18 @@ Affix the EW11 dongle somewhere to create a nice end result:
 
 ![Device Placement](https://user-images.githubusercontent.com/2150060/184902815-525e00a9-7764-48a8-839f-785c5ac66a86.jpeg)
 
+### Elfin/Protoss software configuration
 
+For WiFi devices: Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. 
+For Ethernet devices: retrieve the IP address assigned to your device from your router.
 
-### EW11 software configuration
-
-Connect to the hotspot with the device of your choice and go to [http://10.10.100.254](http://10.10.100.254/) on a web browser. Login and password are both `admin`.
+Login and password are both `admin`.
 
 Go to the *Serial port settings* and change the baud rate to 9600<sup>[†](#baudrate)</sup> (leave the rest unchanged: 8 bits, 1 stop bit, no parity). Change the protocol to `Modbus`. Press Submit.
 
 Go to the *Communication settings* and check that you are using a `Tcp server` Protocol with a `Uart` Route (at the bottom). Submit.
 
-Go to the *System settings*, change the password to a password of your choice. On the same page, change the WiFi mode to STA, type the SSID of your WiFi router in *STA SSID* and the WiFi password as the *STA KEY*. Under *Network Information* you can switch of the DHCP to set a fixed IP-address to the device. Optionally change the WAN DNS to 1.1.1.1 to stop the device from using it's Chinese default DNS server (1.1.1.1 is CloudFlare DNS, 8.8.8.8 if you prefer Google). Press Submit.
+Go to the *System settings*, change the password to a password of your choice. On the same page, for WiFi-devices: change the WiFi mode to STA, type the SSID of your WiFi router in *STA SSID* and the WiFi password as the *STA KEY*. For Ehternet-devices: set a fixed IP for your device in the *WAN settings*. Under *Network Information* you can switch of the DHCP to set a fixed IP-address to the device. Optionally change the WAN DNS to 1.1.1.1 to stop the device from using it's Chinese default DNS server (1.1.1.1 is CloudFlare DNS, 8.8.8.8 if you prefer Google). Press Submit.
 
 Go to *Others* to reboot (reset) the device, so that it connects to your home WiFi. If you didn't set the IP-address to something static, you'll need to retrieve the IP-address assigned to the device from your network router. The device announces itself very clearly as “EW11” from “Shanghai High-Flying Electronics Technology Ltd”.
 
@@ -108,6 +115,8 @@ Please make sure to assign your inverter a static IP in your router, as changing
 ### Connect to the Modbus TCP port exposed by your dongle on your home network
 
 Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
+
+⚠**Warning**⚠: connections via a Huawei Dongle are noticeably more unreliable than other options. We therefore recommend AGAINST this option if possible.
 
 ⚠**Note**⚠: when the dongle is unable to connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
 
