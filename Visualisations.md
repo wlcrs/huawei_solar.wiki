@@ -1,6 +1,8 @@
+# ApexCharts
+
 By using ApexCharts, you can create some fancy visualisations
 
-# 24 hour overview
+## 24 hour overview
 
 ![image](https://user-images.githubusercontent.com/2150060/158994603-b0eea99c-7028-4417-ade7-137c5eecdf2b.png)
 
@@ -42,7 +44,7 @@ series:
     transform: return -Math.min(0,x);
 ```
 
-# 24 hour battery charge/discharge
+## 24 hour battery charge/discharge
 
 ![image](https://user-images.githubusercontent.com/2150060/158994735-0a2e211a-ea23-4d35-9a97-f6ea138e3387.png)
 
