@@ -105,7 +105,7 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
-### Via with which the inverter is directly connected to your home network
+### Via the IP with which the inverter is directly connected to your home network
 
 With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. 
 
