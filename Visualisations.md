@@ -222,3 +222,54 @@ With these extra template sensors, you can define the [Tesla Style power card](h
 ```
 
 Source: [Post by m4xg in the HA Community Thread](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/2508?u=wlcrs)
+
+# Power Flow Plus Card
+
+![image](https://user-images.githubusercontent.com/2150060/232686237-374bffd3-41ee-4c69-a293-73dba52f7242.png)
+
+One extra template sensor is needed, of which the reasoning is described in [a HA Community Forum post](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/2532):
+
+```
+      # Real house load
+      #
+      - name: house_consumption_power
+        unique_id: house_consumption_power
+        state_class: measurement
+        device_class: power
+        unit_of_measurement: "W"
+        icon: mdi:solar-power
+        state: >-
+          {% set inv_active_power = states('sensor.inverter_active_power')|float(0) %}
+          {% set pm_active_power = states('sensor.power_meter_active_power')|float(0) %}
+          {{ (inv_active_power - pm_active_power)|float(0)|round(0) }}
+        availability: >-
+          {{ (states('sensor.inverter_active_power')|is_number)
+              and (states('sensor.power_meter_active_power')|is_number) }}
+```
+
+With this extra sensor, you can define the [Power Flow Plus Card](https://github.com/flixlix/power-flow-card-plus) as follows:
+```
+  - type: custom:power-flow-card-plus
+    title: Power Flow - Now
+    min_flow_rate: 3
+    max_flow_rate: 10
+    watt_threshold: 7800
+    kw_decimals: 3
+    w_decimals: 0
+    clickable_entities: true
+    dashboard_link: /energy
+    entities:
+      home:
+        entity: sensor.house_consumption_power
+      solar:
+        entity: sensor.inverter_input_power
+      battery:
+        entity: sensor.battery_charge_discharge_power
+        state_of_charge: sensor.battery_state_of_capacity
+        color_circle: true
+      grid:
+        entity: sensor.power_meter_active_power
+    inverted_entities: grid,battery
+```
+
+Sources: [Post 1 by heinemannj in the HA Community Thread](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/2530) and [Post 2 by heinemannj in the HA Community Thread](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/2532)
