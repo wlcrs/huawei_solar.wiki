@@ -81,7 +81,7 @@ Include above package files into configuration.yaml:
 `Custom Cards` needs to be installed via `HACS`.
 
 Potentially a couple of Custom Cards are missing in above listing.
-Please crosscheck and report in Dashboard Discussion.
+Please crosscheck and report in [Dashboard Discussion](https://github.com/wlcrs/huawei_solar/discussions/355).
 
 # Colors for Entities within Dashboard Cards ##########
 
@@ -1225,7 +1225,13 @@ It is mandatory to create each Dashboard page by using the view type `Grid (layo
 
 ![image](https://user-images.githubusercontent.com/3251642/235348111-7b9a6533-2f0e-4995-a4d9-44c7a61f6648.png)
 
+To add a card (row) select the `Manual` option and `insert the YAML code as below`.
+
+![image](https://user-images.githubusercontent.com/3251642/235348809-67b10e17-3201-426b-beb0-ac1b8b5cd35f.png)
+
 ### Level 2 - Row 1
+
+![image](https://user-images.githubusercontent.com/3251642/235348316-4d702691-8236-404f-8dfb-59655403087a.png)
 
     type: custom:layout-card
     layout_type: custom:grid-layout
@@ -1247,6 +1253,8 @@ It is mandatory to create each Dashboard page by using the view type `Grid (layo
       padding: 0px;
 
 ### Level 2 - Row 2
+
+![image](https://user-images.githubusercontent.com/3251642/235348335-c22cb736-ddb2-4f6c-874a-08834e18ec7c.png)
 
     type: custom:layout-card
     layout_type: custom:grid-layout
@@ -1814,6 +1822,8 @@ It is mandatory to create each Dashboard page by using the view type `Grid (layo
 
 ### Level 2 - Row 3
 
+![image](https://user-images.githubusercontent.com/3251642/235348372-bf71f27a-84ed-420b-bb81-c662f51b85bc.png)
+
     type: custom:layout-card
     layout_type: custom:grid-layout
     cards:
@@ -2179,6 +2189,8 @@ It is mandatory to create each Dashboard page by using the view type `Grid (layo
       padding: 0px;
 
 ### Level 3 - Row 1
+
+![image](https://user-images.githubusercontent.com/3251642/235344073-e843e209-4062-40bc-9829-44807bbb017c.png)
 
     type: custom:layout-card
     layout_type: custom:grid-layout
@@ -3093,6 +3105,8 @@ It is mandatory to create each Dashboard page by using the view type `Grid (layo
       padding: 0px;
 
 ### Level 4 - Row 1
+
+![image](https://user-images.githubusercontent.com/3251642/235344168-5ecb3984-868b-4747-af4b-28ccc3f5b455.png)
 
     type: custom:layout-card
     layout_type: custom:grid-layout
