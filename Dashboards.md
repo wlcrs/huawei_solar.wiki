@@ -17,7 +17,7 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 # Level Two
 
-![image](https://user-images.githubusercontent.com/3251642/235343711-76f7913a-18dd-4a17-a914-ec6eb4715a63.png)
+![image](https://user-images.githubusercontent.com/3251642/235351541-3fe96a4b-1b24-4a92-8f77-63b6b9632f5f.png)
 
 |Dashboard|Row                  |Integration        |Custom Sensors                                                           |
 |---------|---------------------|-------------------|-------------------------------------------------------------------------|
