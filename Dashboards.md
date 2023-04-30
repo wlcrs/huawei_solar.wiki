@@ -2,9 +2,9 @@
 
 Under construction and to be verified ...
 
-* Dashboards Ideas/Proposals only
+* Dashboards Ideas/Proposals only.
 * Alpha version at this stage. Especially the persistant template sensors should be validated by the community.
-* No support by "Huawei Solar" integration
+* No support by "Huawei Solar" integration.
 * Not for HA beginners ...
 
 Already opened Discussion: [Wiki > Dashboard #355](https://github.com/wlcrs/huawei_solar/discussions/355)
@@ -1220,6 +1220,10 @@ Please crosscheck and report in Dashboard Discussion.
     # ########## End: Utility Meter Sensors ##########
 
 ## Dashboard Cards
+
+It is mandatory to create each Dashboard page by using the view type `Grid (layout-card)`.
+
+![image](https://user-images.githubusercontent.com/3251642/235348111-7b9a6533-2f0e-4995-a4d9-44c7a61f6648.png)
 
 ### Level 2 - Row 1
 
