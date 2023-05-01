@@ -22,9 +22,9 @@ To be constructed by your own based on `Level Two - Row 2`.
 |Dashboard|Row                  |Integration        |Custom Sensors                                                           |
 |---------|---------------------|-------------------|-------------------------------------------------------------------------|
 |Level Two|[1](#Level-2---Row-1)|Weather integration|TBD by your own                                                          |
-|Level Two|[2](#Level-2---Row-2)|Huawei Solar       |[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|
+|Level Two|[2](#Level-2---Row-2)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|
 |Level Two|[2](#Level-2---Row-2)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Remaining Solar Forecast](#S7)                |
-|Level Two|[3](#Level-2---Row-3)|Huawei Solar       |[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)  |
+|Level Two|[3](#Level-2---Row-3)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)  |
 
 # Level Three
 
@@ -32,7 +32,7 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 |Dashboard  |Row                  |Integration |Custom Sensors                       |
 |-----------|---------------------|------------|-------------------------------------|
-|Level Three|[1](#Level-3---Row-1)|Huawei Solar|[All Custom Sensors](#Custom-Sensors)|
+|Level Three|[1](#Level-3---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|
 
 # Level Four
 
@@ -40,23 +40,48 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 |Dashboard |Row                  |Integration |Custom Sensors                       |
 |----------|---------------------|------------|-------------------------------------|
-|Level Four|[1](#Level-4---Row-1)|Huawei Solar|[All Custom Sensors](#Custom-Sensors)|
+|Level Four|[1](#Level-4---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|
 
 # Requirements
 
+## Huawei Solar integration Sensors
+
+* **All Sensors shiped by** `Huawei Solar` Integration, **including the Diagnostic and the less popular** sensors which are disabled by default.
+  - The less popular **to be enabled after installation** by going to the settings page of the relevant device, clicking on +XX entities not shown, clicking in the relevant sensor and then clicking Enable in the settings window.
+
+* **All advandced Configuration sensors** by using the elevate permissions feature.
+  - **To be activated during Integration installation**.
+  - The advanced Configuration sensors are **extremely useful especially for battery management/control**.
+
+![image](https://user-images.githubusercontent.com/3251642/235415608-761582c4-4d2f-4eeb-b6c8-52aaba3c2e1d.png)
+
+### Overview
+
+|Inverter|Power Meter|Battery|
+|--------|-----------|-------|
+|![image](https://github.com/wlcrs/huawei_solar/blob/main/images/inverter_sensors.png)|![image](https://github.com/wlcrs/huawei_solar/blob/main/images/power_meter_sensors.png)|![image](https://github.com/wlcrs/huawei_solar/blob/main/images/battery_sensors.png)|
+|![image](https://user-images.githubusercontent.com/3251642/235419233-205d30bc-4b92-4e20-ba91-3219e466462e.png)|![image](https://user-images.githubusercontent.com/3251642/235419672-1d854d42-edc5-4e50-bff9-f57dfbc009d6.png)|![image](https://user-images.githubusercontent.com/3251642/235419814-d61153e8-dfe6-4476-9b46-7931ade03e9e.png)|
+|![image](https://user-images.githubusercontent.com/3251642/235419395-89367a7f-b398-47b4-bbc2-e186ec972735.png)||![image](https://github.com/wlcrs/huawei_solar/blob/main/images/battery_configuration.png)|
+
 ## Custom Sensors
 
-|Integration |Custom sensors                      |Subfolder|Package name                                                        |
-|------------|------------------------------------|---------|--------------------------------------------------------------------|
-|Huawei Solar|<a name="s1">Solar Yield</a>        |packages |[huawei-solar-yield-package.yaml](#Solar-Yield)                     |
-|Huawei Solar|<a name="s2">Battery Status</a>     |packages |[huawei-solar-battery-card-package.yaml](#Battery-Status)           |
-|Huawei Solar|<a name="s3">Battery Corrections</a>|packages |[huawei-solar-battery-correction-package.yaml](#Battery-Corrections)|
-|Huawei Solar|<a name="s4">Diagnostics</a>        |packages |[huawei-solar-diagnostic-package.yaml](#Diagnostics)                |
-|Huawei Solar|<a name="s5">Power Flows</a>        |packages |[huawei-solar-power-flow-card-package.yaml](#Power-Flows)           |
-|Huawei Solar|<a name="s6">Energy Flows</a>       |packages |[huawei-solar-energy-flow-card-package.yaml](#Energy-Flows)         |
-|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|<a name="s7">Remaining Solar Forecast</a>|packages |[huawei-solar-energy-flow-card-package.yaml](#Remaining-Solar-Forecast)         |
+`Huawei Solar` integration only exposes the information and functions made available by Huawei Solar inverters firmware, directly via one of its Modbus interfaces in Home Assistant.
 
-Include above package files into configuration.yaml:
+But under specific conditions Inverter, Battery and Power Meter figures do not fit together and/or are incomplete.
+
+A couple of adaptations are required to archieve an reliable reporting and monitoring:
+
+|Integration |Custom sensors                      |Subfolder|Package name                                                        |Description|
+|------------|------------------------------------|---------|--------------------------------------------------------------------|-----------|
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s1">Solar Yield</a>        |packages |[huawei-solar-yield-package.yaml](#Solar-Yield)                     |[Yield of solar panels](https://github.com/wlcrs/huawei_solar/wiki/Daily-Solar-Yield) and required corrections for efficiency losses or overproduction by the inverter.|
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s2">Battery Status</a>     |packages |[huawei-solar-battery-card-package.yaml](#Battery-Status)           ||
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s3">Battery Corrections</a>|packages |[huawei-solar-battery-correction-package.yaml](#Battery-Corrections)||
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s4">Diagnostics</a>        |packages |[huawei-solar-diagnostic-package.yaml](#Diagnostics)                ||
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s5">Power Flows</a>        |packages |[huawei-solar-power-flow-card-package.yaml](#Power-Flows)           ||
+|[Huawei Solar](#Huawei-Solar-integration-Sensors)|<a name="s6">Energy Flows</a>       |packages |[huawei-solar-energy-flow-card-package.yaml](#Energy-Flows)         ||
+|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|<a name="s7">Remaining Solar Forecast</a>|packages |[huawei-solar-energy-flow-card-package.yaml](#Remaining-Solar-Forecast)         ||
+
+Include above [package](https://www.home-assistant.io/docs/configuration/packages/) files into [configuration.yaml](https://www.home-assistant.io/docs/configuration/):
 
     homeassistant:
       packages:
