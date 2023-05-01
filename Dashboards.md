@@ -95,6 +95,8 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 
 ## Lovelace Cards 
 
+`Custom Cards` to be installed via `HACS` as recommended by the card developer.
+
 |Name|Installation|Description|
 |----|------------|-----------|
 |[custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)|HACS|Allows you to apply CSS styles to various elements of the Home Assistant frontend.|
@@ -107,8 +109,6 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 |[gauge](https://www.home-assistant.io/dashboards/gauge/)|N/A|The Gauge card is a basic card that allows visually seeing sensor data.
 |[custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)|HACS|A higly customizable graph card.
 |[custom:mushroom](https://github.com/piitaya/lovelace-mushroom)|HACS|Mushroom is a collection of cards for Home Assistant Dashboard UI.
-
-`Custom Cards` to be installed via `HACS` as recommended by the card developer.
 
 Potentially a couple of Custom Cards are missing in above listing.
 Please crosscheck and report in [Dashboard Discussion](https://github.com/wlcrs/huawei_solar/discussions/355).
