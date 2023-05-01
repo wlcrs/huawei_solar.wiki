@@ -95,18 +95,20 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 
 ## Lovelace Cards 
 
-* [custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)
-* [custom:layout-card](https://github.com/thomasloven/lovelace-layout-card)
-* [vertical-stack](https://www.home-assistant.io/dashboards/vertical-stack/)
-* [horizontal-stack](https://www.home-assistant.io/dashboards/horizontal-stack/)
-* [custom:hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather)
-* [custom:power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus)
-* [custom:system-energy-flow-card](https://github.com/Neuvidor/system-energy-flow-card)
-* [gauge](https://www.home-assistant.io/dashboards/gauge/)
-* [custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)
-* [custom:mushroom](https://github.com/piitaya/lovelace-mushroom)
+|Name|Installation|Description|
+|----|------------|-----------|
+|[custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)|HACS|Allows you to apply CSS styles to various elements of the Home Assistant frontend.|
+|[custom:layout-card](https://github.com/thomasloven/lovelace-layout-card)|HACS|Get more control over the placement of lovelace cards.
+|[vertical-stack](https://www.home-assistant.io/dashboards/vertical-stack/)|N/A|Group multiple cards so they always sit in the same column.
+|[horizontal-stack](https://www.home-assistant.io/dashboards/horizontal-stack/)|N/A|Group multiple cards, so they always sit in the same line.
+|[custom:hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather)|HACS|Hourly weather card for Home Assistant.
+|[custom:power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus)|HACS|Display current `power`, gas, and water usage in a display that matches the official Energy Distribution card.
+|[custom:system-energy-flow-card](https://github.com/Neuvidor/system-energy-flow-card)|HACS|Display current `energy`, gas, and water usage in a display that matches the official Energy Distribution card. 
+|[gauge](https://www.home-assistant.io/dashboards/gauge/)|N/A|The Gauge card is a basic card that allows visually seeing sensor data.
+|[custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)|HACS|A higly customizable graph card.
+|[custom:mushroom](https://github.com/piitaya/lovelace-mushroom)|HACS|Mushroom is a collection of cards for Home Assistant Dashboard UI.
 
-`Custom Cards` needs to be installed via `HACS`.
+`Custom Cards` to be installed via `HACS` as recommended by the card developer.
 
 Potentially a couple of Custom Cards are missing in above listing.
 Please crosscheck and report in [Dashboard Discussion](https://github.com/wlcrs/huawei_solar/discussions/355).
