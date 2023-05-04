@@ -21,7 +21,7 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 |Dashboard|Row                  |Integration        |Custom Sensors                       |Cards                              |
 |---------|---------------------|-------------------|-------------------------------------|-----------------------------------|
-|Level Two|[1](#Level-2---Row-1)|Weather integration|TBD by your own                      |custom:hourly-weather              |
+|Level Two|[1](#Level-2---Row-1)|Weather integration|TBD by your own                      |[custom:hourly-weather](#c6)       |
 |Level Two|[2](#Level-2---Row-2)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:system-energy-flow-card](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
 |Level Two|[2](#Level-2---Row-2)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Power Flows](#S5)<br>[Remaining Solar Forecast](#S7)|[custom:apexcharts-card](#c10)|
 |Level Two|[3](#Level-2---Row-3)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)|[custom:apexcharts-card](#c10)|
