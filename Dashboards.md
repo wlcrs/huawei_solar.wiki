@@ -97,6 +97,8 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 
 `Custom Cards` to be installed via `HACS` as recommended by the card developer.
 
+* No support by "Huawei Solar" integration.
+
 |Name|Installation|Description|
 |----|------------|-----------|
 |<a name="c1">[custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)</a>|HACS|Allows you to apply CSS styles to various elements of the Home Assistant frontend.|
@@ -2345,6 +2347,15 @@ To add a card (row) select the `Manual` option and `insert the YAML code as belo
 
 ![image](https://user-images.githubusercontent.com/3251642/235344073-e843e209-4062-40bc-9829-44807bbb017c.png)
 
+Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-elements/) card background image (`800 x 628 px`) with the file name `sun2000-luna2000.png` to
+[HA www image folder](https://www.home-assistant.io/integrations/http#hosting-files) `/config/www/images/huawei-solar`.
+
+![image](https://user-images.githubusercontent.com/3251642/236136832-38a6f1e9-7a02-414a-9df3-25b6c92e38a8.png)
+
+Ensure that the image size will not change!
+
+![sun2000-luna2000](https://user-images.githubusercontent.com/3251642/236135482-be11b69e-7d5c-4fdb-a753-64111c62f73a.png)
+
     type: custom:layout-card
     layout_type: custom:grid-layout
     cards:
@@ -3260,6 +3271,15 @@ To add a card (row) select the `Manual` option and `insert the YAML code as belo
 ### Level 4 - Row 1
 
 ![image](https://user-images.githubusercontent.com/3251642/235344168-5ecb3984-868b-4747-af4b-28ccc3f5b455.png)
+
+Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-elements/) card background image (`1600 x 784 px`) with the file name `huawei-sun2000-power-energy-flows.png` to
+[HA www image folder](https://www.home-assistant.io/integrations/http#hosting-files) `/config/www/images/huawei-solar`.
+
+![image](https://user-images.githubusercontent.com/3251642/236138441-c54f3d4e-9282-4d9e-ae64-102ed840d076.png)
+
+Ensure that the image size will not change!
+
+![huawei-sun2000-power-energy-flows](https://user-images.githubusercontent.com/3251642/236138507-6ced38ff-156e-4bbf-a012-af4a4e904f51.png)
 
     type: custom:layout-card
     layout_type: custom:grid-layout
