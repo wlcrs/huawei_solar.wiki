@@ -19,28 +19,28 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 ![image](https://user-images.githubusercontent.com/3251642/235351541-3fe96a4b-1b24-4a92-8f77-63b6b9632f5f.png)
 
-|Dashboard|Row                  |Integration        |Custom Sensors                                                           |
-|---------|---------------------|-------------------|-------------------------------------------------------------------------|
-|Level Two|[1](#Level-2---Row-1)|Weather integration|TBD by your own                                                          |
-|Level Two|[2](#Level-2---Row-2)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|
-|Level Two|[2](#Level-2---Row-2)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Remaining Solar Forecast](#S7)                |
-|Level Two|[3](#Level-2---Row-3)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)  |
+|Dashboard|Row                  |Integration        |Custom Sensors                       |Cards                              |
+|---------|---------------------|-------------------|-------------------------------------|-----------------------------------|
+|Level Two|[1](#Level-2---Row-1)|Weather integration|TBD by your own                      |custom:hourly-weather              |
+|Level Two|[2](#Level-2---Row-2)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:system-energy-flow-card](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
+|Level Two|[2](#Level-2---Row-2)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Power Flows](#S5)<br>[Remaining Solar Forecast](#S7)|[custom:apexcharts-card](#c10)|
+|Level Two|[3](#Level-2---Row-3)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)|[custom:apexcharts-card](#c10)|
 
 # Level Three
 
 ![image](https://user-images.githubusercontent.com/3251642/235344073-e843e209-4062-40bc-9829-44807bbb017c.png)
 
-|Dashboard  |Row                  |Integration |Custom Sensors                       |
-|-----------|---------------------|------------|-------------------------------------|
-|Level Three|[1](#Level-3---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|
+|Dashboard  |Row                  |Integration |Custom Sensors                       |Cards                    |
+|-----------|---------------------|------------|-------------------------------------|-------------------------|
+|Level Three|[1](#Level-3---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)<br>[custom:bar-card](#c13)<br>[custom:apexcharts-card](#c10)|
 
 # Level Four
 
 ![image](https://user-images.githubusercontent.com/3251642/235344168-5ecb3984-868b-4747-af4b-28ccc3f5b455.png)
 
-|Dashboard |Row                  |Integration |Custom Sensors                       |
-|----------|---------------------|------------|-------------------------------------|
-|Level Four|[1](#Level-4---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|
+|Dashboard |Row                  |Integration |Custom Sensors                       |Cards                    |
+|----------|---------------------|------------|-------------------------------------|-------------------------|
+|Level Four|[1](#Level-4---Row-1)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)<br>[custom:power-flow-card-plus](#c7)<br>[custom:system-energy-flow-card](#c8)|
 
 # Requirements
 
@@ -99,16 +99,19 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 
 |Name|Installation|Description|
 |----|------------|-----------|
-|[custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)|HACS|Allows you to apply CSS styles to various elements of the Home Assistant frontend.|
-|[custom:layout-card](https://github.com/thomasloven/lovelace-layout-card)|HACS|Get more control over the placement of lovelace cards.
-|[vertical-stack](https://www.home-assistant.io/dashboards/vertical-stack/)|N/A|Group multiple cards so they always sit in the same column.
-|[horizontal-stack](https://www.home-assistant.io/dashboards/horizontal-stack/)|N/A|Group multiple cards, so they always sit in the same line.
-|[custom:hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather)|HACS|Hourly weather card for Home Assistant.
-|[custom:power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus)|HACS|Display current `power`, gas, and water usage in a display that matches the official Energy Distribution card.
-|[custom:system-energy-flow-card](https://github.com/Neuvidor/system-energy-flow-card)|HACS|Display current `energy`, gas, and water usage in a display that matches the official Energy Distribution card. 
-|[gauge](https://www.home-assistant.io/dashboards/gauge/)|N/A|The Gauge card is a basic card that allows visually seeing sensor data.
-|[custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)|HACS|A higly customizable graph card.
-|[custom:mushroom](https://github.com/piitaya/lovelace-mushroom)|HACS|Mushroom is a collection of cards for Home Assistant Dashboard UI.
+|<a name="c1">[custom:card-mod 3](https://github.com/thomasloven/lovelace-card-mod)</a>|HACS|Allows you to apply CSS styles to various elements of the Home Assistant frontend.|
+|<a name="c2">[custom:layout-card](https://github.com/thomasloven/lovelace-layout-card)</a>|HACS|Get more control over the placement of lovelace cards.
+|<a name="c3">[vertical-stack](https://www.home-assistant.io/dashboards/vertical-stack/)</a>|N/A|Group multiple cards so they always sit in the same column.
+|<a name="c4">[horizontal-stack](https://www.home-assistant.io/dashboards/horizontal-stack/)</a>|N/A|Group multiple cards, so they always sit in the same line.
+|<a name="c5">[custom:vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)</a>|HACS|Group multiple cards into a single sleek card.
+|<a name="c6">[custom:hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather)</a>|HACS|Hourly weather card for Home Assistant.
+|<a name="c7">[custom:power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus)</a>|HACS|Display current `power`, gas, and water usage in a display that matches the official Energy Distribution card.
+|<a name="c8">[custom:system-energy-flow-card](https://github.com/Neuvidor/system-energy-flow-card)</a>|HACS|Display current `energy`, gas, and water usage in a display that matches the official Energy Distribution card. 
+|<a name="c9">[gauge](https://www.home-assistant.io/dashboards/gauge/)</a>|N/A|The Gauge card is a basic card that allows visually seeing sensor data.
+|<a name="c10">[custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)</a>|HACS|A higly customizable graph card.
+|<a name="c11">[custom:mushroom](https://github.com/piitaya/lovelace-mushroom)</a>|HACS|Mushroom is a collection of cards for Home Assistant Dashboard UI.
+|<a name="c12">[picture-elements](https://www.home-assistant.io/dashboards/picture-elements/)</a>|N/A|Position icons or text and even services on an image based on coordinates.
+|<a name="c13">[custom:bar-card](https://github.com/custom-cards/bar-card)</a>|HACS|Customizable Animated Bar card.
 
 Potentially a couple of Custom Cards are missing in above listing.
 Please crosscheck and report in [Dashboard Discussion](https://github.com/wlcrs/huawei_solar/discussions/355).
