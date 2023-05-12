@@ -105,6 +105,14 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
         huawei_solar_energy_flow_card: !include packages/huawei-solar-energy-flow-card-package.yaml
         solcast_solar: !include packages/solcast-solar-package.yaml
 
+### Overview
+
+![image](https://github.com/wlcrs/huawei_solar/assets/3251642/227ac480-57c8-4ce5-8438-0b672f43bffa)
+
+### Calculations
+
+![image](https://github.com/wlcrs/huawei_solar/assets/3251642/7ac177e4-62fa-45fc-9a23-159111a4e567)
+
 ## Lovelace Cards 
 
 `Custom Cards` to be installed via `HACS` as recommended by the card developer.
