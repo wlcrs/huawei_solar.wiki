@@ -22,7 +22,7 @@ To be constructed by your own based on `Level Two - Row 2`.
 |Dashboard|Row                  |Integration        |Custom Sensors                       |Cards                              |
 |---------|---------------------|-------------------|-------------------------------------|-----------------------------------|
 |Level Two|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-1.yaml)|Weather integration|TBD by your own                      |[custom:hourly-weather](#c6)       |
-|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:system-energy-flow-card](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
+|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
 |Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-3.yaml)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Power Flows](#S5)<br>[Remaining Solar Forecast](#S7)|[custom:apexcharts-card](#c10)|
 |Level Two|[3](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-3.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)|[custom:apexcharts-card](#c10)|
 
@@ -47,7 +47,7 @@ Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-eleme
 |Dashboard |Column               |Integration |Custom Sensors                       |Cards                    |Background Image|Image Size|
 |----------|---------------------|------------|-------------------------------------|-------------------------|----------------|----------|
 |Level Four|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/423-pv-col-1.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)|[sun2000-luna2000-power-energy-flows.png](https://github.com/heinemannj/home-assistant-config/blob/master/www/images/huawei-solar/sun2000-luna2000-power-energy-flows.png)|`953 x 508 px`|
-|Level Four|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/423-pv-col-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:power-flow-card-plus](#c7)<br>[custom:system-energy-flow-card](#c8)||
+|Level Four|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/423-pv-col-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)||
 
 Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-elements/) card background image to
 [HA www image folder](https://www.home-assistant.io/integrations/http#hosting-files) `/config/www/images/huawei-solar` and ensure that the image size will not change.
@@ -120,7 +120,7 @@ Include above [package](https://www.home-assistant.io/docs/configuration/package
 |<a name="c5">[custom:vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card)</a>|HACS|Group multiple cards into a single sleek card.
 |<a name="c6">[custom:hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather)</a>|HACS|Hourly weather card for Home Assistant.
 |<a name="c7">[custom:power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus)</a>|HACS|Display current `power`, gas, and water usage in a display that matches the official Energy Distribution card.
-|<a name="c8">[custom:system-energy-flow-card](https://github.com/Neuvidor/system-energy-flow-card)</a>|HACS|Display current `energy`, gas, and water usage in a display that matches the official Energy Distribution card. 
+|<a name="c8">[custom:energy-flow-card-plus](https://github.com/flixlix/energy-flow-card-plus)</a>|HACS|Display current `energy`, gas, and water usage in a display that matches the official Energy Distribution card. 
 |<a name="c9">[gauge](https://www.home-assistant.io/dashboards/gauge/)</a>|N/A|The Gauge card is a basic card that allows visually seeing sensor data.
 |<a name="c10">[custom:apexcharts-card](https://github.com/RomRider/apexcharts-card)</a>|HACS|A higly customizable graph card.
 |<a name="c11">[custom:mushroom](https://github.com/piitaya/lovelace-mushroom)</a>|HACS|Mushroom is a collection of cards for Home Assistant Dashboard UI.
