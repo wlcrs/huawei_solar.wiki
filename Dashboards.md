@@ -21,10 +21,10 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 |Dashboard|Row                  |Integration        |Custom Sensors                       |Cards                              |
 |---------|---------------------|-------------------|-------------------------------------|-----------------------------------|
-|Level Two|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-1.yaml)|Weather integration|TBD by your own                      |[custom:hourly-weather](#c6)       |
-|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
-|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-3.yaml)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Power Flows](#S5)<br>[Remaining Solar Forecast](#S7)|[custom:apexcharts-card](#c10)|
-|Level Two|[3](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/421-pv-row-3.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)|[custom:apexcharts-card](#c10)|
+|Level Two|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/421-pv-row-1.yaml)|Weather integration|TBD by your own                      |[custom:hourly-weather](#c6)       |
+|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/421-pv-row-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Battery Status](#S2)<br>[Battery Corrections](#S3)<br>[Power Flows](#S5)<br>[Energy Flows](#S6)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)<br>[gauge](#c9)<br>[custom:vertical-stack-in-card](#c5)<br>[custom:mushroom-template-card](#c11)|
+|Level Two|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/421-pv-row-2.yaml)|[Solcast Solar](https://github.com/oziee/ha-solcast-solar)|[Power Flows](#S5)<br>[Remaining Solar Forecast](#S7)|[custom:apexcharts-card](#c10)|
+|Level Two|[3](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/421-pv-row-3.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[Solar Yield](#S1)<br>[Energy Flows](#S6)<br>[Battery Corrections](#S3)|[custom:apexcharts-card](#c10)|
 
 # Level Three
 
@@ -32,8 +32,8 @@ To be constructed by your own based on `Level Two - Row 2`.
 
 |Dashboard  |Column               |Integration |Custom Sensors                       |Cards                    |Background Image|Image Size|
 |-----------|---------------------|------------|-------------------------------------|-------------------------|----------------|----------|
-|Level Three|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/422-pv-col-1.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)<br>[custom:bar-card](#c13)|[sun2000-luna2000.png](https://github.com/heinemannj/home-assistant-config/blob/master/www/images/huawei-solar/sun2000-luna2000.png)|`800 x 628 px`|
-|Level Three|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/422-pv-col-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:apexcharts-card](#c10)||
+|Level Three|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/422-pv-col-1.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)<br>[custom:bar-card](#c13)|[sun2000-luna2000.png](https://github.com/heinemannj/home-assistant-config/blob/master/www/images/huawei-solar/sun2000-luna2000.png)|`800 x 628 px`|
+|Level Three|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/422-pv-col-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:apexcharts-card](#c10)||
 
 Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-elements/) card background image to
 [HA www image folder](https://www.home-assistant.io/integrations/http#hosting-files) `/config/www/images/huawei-solar` and ensure that the image size will not change.
@@ -46,8 +46,8 @@ Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-eleme
 
 |Dashboard |Column               |Integration |Custom Sensors                       |Cards                    |Background Image|Image Size|
 |----------|---------------------|------------|-------------------------------------|-------------------------|----------------|----------|
-|Level Four|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/423-pv-col-1.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)|[sun2000-luna2000-power-energy-flows.png](https://github.com/heinemannj/home-assistant-config/blob/master/www/images/huawei-solar/sun2000-luna2000-power-energy-flows.png)|`953 x 508 px`|
-|Level Four|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/cards/423-pv-col-2.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)||
+|Level Four|[1](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/cards/423-pv-col-1.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[picture-elements](#c12)|[sun2000-luna2000-power-energy-flows.png](https://github.com/heinemannj/home-assistant-config/blob/master/www/images/huawei-solar/sun2000-luna2000-power-energy-flows.png)|`953 x 508 px`|
+|Level Four|[2](https://github.com/heinemannj/home-assistant-config/blob/master/dashboards/420-pv/views/423-pv.yaml)|[Huawei Solar](#Huawei-Solar-integration-Sensors)|[All Custom Sensors](#Custom-Sensors)|[custom:power-flow-card-plus](#c7)<br>[custom:energy-flow-card-plus](#c8)||
 
 Upload [picture-elements](https://www.home-assistant.io/dashboards/picture-elements/) card background image to
 [HA www image folder](https://www.home-assistant.io/integrations/http#hosting-files) `/config/www/images/huawei-solar` and ensure that the image size will not change.
