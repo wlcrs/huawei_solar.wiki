@@ -67,3 +67,68 @@ sensor:
 ```
 
 The snippets should be added to your `configuration.yaml` file. If you already have `template` or `sensor` sections, then add the content to the relevant section, without the first line, e.g. without `sensor:` or `template:`.
+
+
+### Energy Calculation from the Inverter and Battery sensors values (without Riemann Integration)
+
+As the above properly wrote formula:
+
+```
+PV Daily Input Yield = Daily Yield - Battery Day Discharge + Battery Day Charge
+```
+And the generic consequent formula: 
+```
+PV Total Input Yield = Total Yield - Battery Total Discharge + Battery Total Charge
+```
+
+It is possible to calculate the values exactly how those are calculated by Fusion Solar app: The daily values calculated in this way meet the Fusion Solar app values.
+
+These are the lines to add in the `configuration.yaml` file in the `template` or `sensor` sections:
+
+```yaml
+  - platform: template
+    sensors:
+      energy_pv:
+        friendly_name: "PV Energy"
+        unique_id: "PV Energy"
+        value_template: "{{ (states('sensor.inverter_total_yield') | float) - (states('sensor.battery_total_discharge') | float) + (states('sensor.battery_total_charge') | float)}}"
+        device_class: energy
+        unit_of_measurement: kWh
+  - platform: template
+    sensors:
+      energy_pv_daily:
+        friendly_name: "PV Energy daily"
+        unique_id: "PV Energy daily"
+        value_template: "{{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.battery_day_discharge') | float) + (states('sensor.battery_day_charge') | float)}}"
+        device_class: energy
+        unit_of_measurement: kWh
+```
+
+Note that during the night, because of inverter's power loss, those values should be negative. 
+Then the `sensor` should be with the `state_class` set to `total`. 
+
+More information are available here: https://developers.home-assistant.io/docs/core/entity/sensor/#available-state-classes
+
+To do that you have to customize the `sensor` created above.
+
+Step 1:
+Add the following rows in the file: /config/customize.yaml (create it if it doesn't exist):
+
+```yaml
+sensor.energy_pv:
+  unit_of_measurement: kWh
+  device_class: energy
+  state_class: total
+
+sensor.energy_pv_daily:
+  unit_of_measurement: kWh
+  device_class: energy
+  state_class: total
+```
+
+And be sure that in `configuration.yaml` should be somewhere the following commands:
+```yaml
+homeassistant:
+  customize: !include customize.yaml
+```
+
