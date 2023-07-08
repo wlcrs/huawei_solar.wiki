@@ -2,6 +2,7 @@
 
 | Inverter series | Inverter model | Firmware | Smart Dongle | Firmware | Connection mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SUN2000 | SUN2000-3.68KTL-L1 | V200R001C00SPC130 | N/A | N/A | Option B | 6607 | 0 | None |
 | SUN2000 | SUN2000-10KTL-M1 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC133| Option B | 502 | 1 |needed to fix requirements in manifest.json (huawei-solar==2.2.6)|
 | SUN2000 | SUN2000-15KTL-M2 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC125| Option A | 6607 | 0 |WIFI on remote instance of HA connected via www.github.com/custom-components/remote_homeassistant|
 | SUN2000 | SUN2000-12KTL-M2 | V100R001C00SPC150 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 1 |Dongle WiFi via home network|
