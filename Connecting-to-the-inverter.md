@@ -26,7 +26,7 @@ Your Power meter and battery - if present - are normally connected to the RS485A
 
 ![Real World View](https://user-images.githubusercontent.com/2150060/179707431-99ceb077-7e92-41ac-8179-2d337c288bcd.png)
 
-Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is `00000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
+Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is either `00000a` or `000000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
 
 * Baud rate: `9600`
 * Protocol type: `MODBUS`
