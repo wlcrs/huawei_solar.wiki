@@ -32,3 +32,4 @@ images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d753
 | SUN2000 | SUN2000L-5KTL-L1 | V200R001C00SPC125 | NO | No | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 | Battery and meter were also detected |
 | SUN2000 | SUN2000-6KTL-M1 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC125 | Option B | 502 | 1 |Dongle WiFi via home network with restricted Modbus TCP|
 | SUN2000 | SUN2000-6KTL-L1 | V200R001C00SPC130 | No | No | Option B | 6607 | 0 |Built-in wifi|
+| SUN2000 | SUN2000-8KTL-M1 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 2 | Dongle on separated wifi |
