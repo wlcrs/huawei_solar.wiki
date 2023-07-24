@@ -100,5 +100,3 @@ template:
 
 #############################
 ```
-
-You might want to change the ``solargeneration`` et al values to something that matches your Home Assistant sensor naming convention.
