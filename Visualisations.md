@@ -108,7 +108,7 @@ yaxis:
 
 Some extra template sensors are needed that compute the necessary values. The inverter efficiency is ignored, so they are not 100% accurate.
 
-```
+```yaml
 template:
   - sensor:
     - name: Grid to Battery
@@ -204,7 +204,7 @@ template:
 ```
 
 With these extra template sensors, you can define the [Tesla Style power card](https://github.com/reptilex/tesla-style-solar-power-card) as follows:
-```
+```yaml
   - type: custom:tesla-style-solar-power-card
     name: Energy Flows
     grid_to_house_entity: sensor.grid_to_house
@@ -229,7 +229,7 @@ Source: [Post by m4xg in the HA Community Thread](https://community.home-assista
 
 One extra template sensor is needed, of which the reasoning is described in [a HA Community Forum post](https://community.home-assistant.io/t/integration-solar-inverter-huawei-2000l/132350/2532):
 
-```
+```yaml
       # Real house load
       #
       - name: house_consumption_power
@@ -248,7 +248,7 @@ One extra template sensor is needed, of which the reasoning is described in [a H
 ```
 
 With this extra sensor, you can define the [Power Flow Plus Card](https://github.com/flixlix/power-flow-card-plus) as follows:
-```
+```yaml
   - type: custom:power-flow-card-plus
     title: Power Flow - Now
     min_flow_rate: 3
