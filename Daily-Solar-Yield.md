@@ -87,7 +87,7 @@ These are the lines to add in the `configuration.yaml` file in the `sensors` sec
 
 ```yaml
 template:
-  - sensors:
+  - sensor:
       - name: energy_pv
         friendly_name: "PV Energy"
         unique_id: "PV Energy"
