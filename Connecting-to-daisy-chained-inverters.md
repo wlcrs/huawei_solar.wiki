@@ -28,43 +28,52 @@ You can also retrieve the slave-id of each device as follows:
 Once you have the installation setup you might want to get combined values for all of the inverters creation / consumption.  An example to support 3 inverters and batteries below is by adding the below to ``configuration.yaml`` ensuring ``sensor`` is not duplicated.
 
 ```
-sensor:
-  - platform: template
-    sensors:
-    # Shows the combined current production of all inverters, in Watts
-    - name: "Inverters Input Power"
+template:
+
+#############################
+#   
+#   WLCRS - Huawei Solar Integrattion - Combine multiple inverter values
+#   See: https://github.com/wlcrs/huawei_solar/wiki/Connecting-to-daisy-chained-inverters
+#
+#   If your HA instance has a /config/packages directory configured, this may be deployed by saving this text into a file
+#   in that location. i.e.   /config/packages/huawei_derived_sensors.yaml
+#
+
+  - sensor:
+    - name: "Solar Generation"
       unique_id: inverter_input_power_combined
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.inverter_input_power_1') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
 
-    # Shows the combined battery state of capacity (SoC), as a percentage
-    - name: "Battery State of Capacity"
+  - sensor:
+    - name: "Solar Battery"
       unique_id: battery_state_of_capacity_combined
       unit_of_measurement: "%"
       device_class: "battery"
       state_class: measurement
       state: "{{ (((states('sensor.battery_state_of_capacity_1') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
 
-    # Shows the combined current battery charge / discharge power, in Watts
-    - name: "Battery Charge Discharge Power"
+  - sensor:
+    - name: "Solar Battery Discharge"
       unique_id: battery_charge_discharge_power_combined
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_2') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
 
-    # Shows the combined daily production of all inverters, in kWh
-    - name: "Inverters Total Daily Yield"
+  - sensor:
+    - name: "Solar Total Daily Yield"
       unique_id: inverter_daily_yield_combined
       unit_of_measurement: "kWh"
       device_class: "energy"
       state_class: total
-	  # Note: total used instad of total_increasing in case of negative yield on L1 / M1 inverters overnight
+      # Note: total used instad of total_increasing in case of negative yield on L1 / M1 inverters overnight
       state: "{{ (states('sensor.inverter_daily_yield_1') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
 
-    # Shows the combined current Active Power of all inverters, in Watts
+  # Shows the combined current Active Power of all inverters, in Watts
+  - sensor:
     - name: "Inverters Active Power"
       unique_id: inverter_active_power_combined
       unit_of_measurement: "W"
@@ -72,12 +81,14 @@ sensor:
       state_class: measurement
       state: "{{ (states('sensor.inverter_active_power_1') | float) + (states('sensor.inverter_active_power_2') | float) + (states('sensor.inverter_active_power_3') | float)}}"
 
-    # Shows the calculated current load, in Watts
+  # Shows the calculated current load, in Watts
+  - sensor:
     - name: "Power Meter Active Load"
       unique_id: power_meter_active_load
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
-      state: "{{ states("sensor.inverter_active_power_combined") | int - states("sensor.power_meter_active_power") | int }}"
+      state: "{{ ((states('sensor.inverter_active_power_combined') | float) - (states('sensor.power_meter_active_power') | float) | round(3) )}}"
+##      state: "{{ (states('sensor.inverter_active_power_combined') | int) - (states('sensor.power_meter_active_power') | int)) }}"
 
 ```
