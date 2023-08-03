@@ -40,7 +40,7 @@ template:
 #
 
   - sensor:
-    - name: "Solar Generation"
+    - name: "Inverters Input Power"
       unique_id: inverter_input_power_combined
       unit_of_measurement: "W"
       device_class: "power"
@@ -48,34 +48,34 @@ template:
       state: "{{ (states('sensor.inverter_input_power_1') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
 
   - sensor:
-    - name: "Solar Battery"
-      unique_id: battery_state_of_capacity_combined
+    - name: "Batteries State of Capacity"
+      unique_id: batteries_state_of_capacity
       unit_of_measurement: "%"
       device_class: "battery"
       state_class: measurement
       state: "{{ (((states('sensor.battery_state_of_capacity_1') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
 
   - sensor:
-    - name: "Solar Battery Discharge"
-      unique_id: battery_charge_discharge_power_combined
+    - name: "Batteries Charge Discharge Power"
+      unique_id: batteries_charge_discharge_power
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_2') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
 
   - sensor:
-    - name: "Solar Total Daily Yield"
-      unique_id: inverter_daily_yield_combined
+    - name: "Inverters Total Daily Yield"
+      unique_id: inverters_total_daily_yield
       unit_of_measurement: "kWh"
       device_class: "energy"
       state_class: total
-      # Note: total used instad of total_increasing in case of negative yield on L1 / M1 inverters overnight
+      # Note: total used instead of total_increasing in case of negative yield on L1 / M1 inverters overnight
       state: "{{ (states('sensor.inverter_daily_yield_1') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
 
   # Shows the combined current Active Power of all inverters, in Watts
   - sensor:
     - name: "Inverters Active Power"
-      unique_id: inverter_active_power_combined
+      unique_id: inverters_active_power
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
