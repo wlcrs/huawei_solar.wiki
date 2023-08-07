@@ -88,7 +88,6 @@ template:
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
-      state: "{{ ((states('sensor.inverter_active_power_combined') | float) - (states('sensor.power_meter_active_power') | float) | round(3) )}}"
-##      state: "{{ (states('sensor.inverter_active_power_combined') | int) - (states('sensor.power_meter_active_power') | int)) }}"
+      state: "{{ ( (states('sensor.inverters_active_power') | int ) - (states('sensor.power_meter_active_power_1') | int )) }}"
 
 ```
