@@ -16,6 +16,8 @@ To use the direct serial connection, you need an "USB to RS485 converter". These
 
 Connect the RS485A1 and RS485B1 pins from the COM-port of your inverter via a twisted pair cable to the two screw terminals of the USB-adapter. A possible cable is a CAT5e cable where you use a pair of wires that is twisted together (for example blue and blue/white).
 
+* ##  For SUN2000L-(2KTL-6KTL)-L1 inverters
+
 In the case of SUN2000L-(2KTL-6KTL)-L1 inverters, these are pins 1 and 2 of the COM-port:
 
 ![sun2000l-com-port](https://user-images.githubusercontent.com/2150060/179545746-b598d637-ca14-4f7d-a4b7-297a897787e4.png)
@@ -25,6 +27,25 @@ Consult the manual of your inverter to verify where these pins are located.
 Your Power meter and battery - if present - are normally connected to the RS485A2 and RS485B2 pins of the COM-port:
 
 ![Real World View](https://user-images.githubusercontent.com/2150060/179707431-99ceb077-7e92-41ac-8179-2d337c288bcd.png)
+
+* ##  For SUN2000L-(3KTL-10KTL)-M1 inverters
+
+In the case of SUN2000L-(3KTL-10KTL)-M1 inverters, these are pins 2 and 4 of the COM-port:
+
+![image](https://github.com/wlcrs/huawei_solar/assets/108674933/e0524b03-ca09-4bd8-bab2-589eff53e234)
+
+As per the following table:
+* pins 1 & 3 are used to connect to an 'upstream' device in the RS485 chain, whilst;
+* pins 2 & 4 are used to connect to 'downstream' devices in the chain.
+
+![image](https://github.com/wlcrs/huawei_solar/assets/108674933/8f7e8b71-68c6-40eb-af28-a0d11e5846a3)
+
+This is illustrated in the following Huawei Smart Dongle wiring diagram, if an Elfin EW-11 type device was to be used instead of the USB Dongle, this would be connected to pins 2 & 4 of the 'Master Inverter' in the diagram.
+
+![259302497-9fdf72c9-722c-40b0-9acd-f80a97855651](https://github.com/wlcrs/huawei_solar/assets/108674933/7d8d4821-1e15-4d7d-b626-1f2dd4e3ac3a)
+
+
+##  Serial Port Configuration on the Inverter
 
 Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is either `00000a` or `000000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
 
