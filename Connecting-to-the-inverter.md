@@ -77,7 +77,7 @@ If your inverter is too far away from your Home Assistant server, you can opt fo
 
 ### Hardware installation
 
-The instructions in these section are specific for the Elfin EW11. Refer to the manual of the Protoss devices for analog instructions.
+The instructions in these section are specific for the Elfin EW11 and the PIN 1 & 2 refer to those on the SUN2000L-(2KTL-6KTL)-L1 inverters, PIN 2 & 4 should be used for SUN2000L-(3KTL-10KTL)-M1 inverters. Refer to the manual of the Protoss devices for analog instructions.
 
 The EW11 green connector has four screw terminals:
 
