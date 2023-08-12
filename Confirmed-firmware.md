@@ -36,3 +36,4 @@
 | SUN2000 | SUN2000-12KTL-M5 | V200R022C10SPC102 | SDongleA-05 | V100R001C00SPC125 | [Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 |Built-in wifi via OpenWRT bridge (Used SNAT instead of DNAT). The inverter IP was set to 192.168.8.1 rather than 192.168.200.1 |
 | SUN2000 | SUN2000-4KTL-L1 | V200R001C00SPC130 | No | No | Option A | 6607 | 1 | Dongle WiFi via home network|
 | SUN2000 | SUN2000-6KTL-M1 | V100R001C00SPC155 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 1 |Dongle WiFi via home network with restricted Modbus TCP|
+| SUN2000 | SUN2000-6KTL-L1 | V200R001C00SPC130 | No | No | Option B | 6607 | 0 | Inverter Wifi connected to home network. Hotspot disabled. Elevated login (installer) fully works allowing battery levels setup. Home assistant running on a VM.
