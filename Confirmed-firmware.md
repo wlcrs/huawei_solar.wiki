@@ -37,4 +37,4 @@
 | SUN2000 | SUN2000-4KTL-L1 | V200R001C00SPC130 | No | No | Option A | 6607 | 1 | Dongle WiFi via home network|
 | SUN2000 | SUN2000-6KTL-M1 | V100R001C00SPC155 | SDongleA-05 | V100R001C00SPC133 | Option B | 502 | 1 |Dongle WiFi via home network with restricted Modbus TCP|
 | SUN2000 | SUN2000-6KTL-L1 | V200R001C00SPC130 | No | No | Option B | 6607 | 0 | Inverter Wifi connected to home network. Hotspot disabled. Elevated login (installer) fully works allowing battery levels setup. Home assistant running on a VM.
-| SUN2000 | SUN2000-4KTL-M1 | V100R001C00SPC155 | SDongleA-05 | V200R022C10SPC107 | Option B | 502 | 1 | Ethernet connection to router, which limits and monitors inverter communications
+| SUN2000 | SUN2000-3KTL-M1 | V100R001C00SPC155 | SDongleA-05 | V200R022C10SPC107 | Option B | 502 | 1 | Ethernet connection to router, which limits and monitors inverter communications
