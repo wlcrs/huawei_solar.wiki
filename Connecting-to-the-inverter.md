@@ -117,7 +117,7 @@ Go to *Others* to reboot (reset) the device, so that it connects to your home Wi
 
 When installing the integration:
 - Select *Network*
-- Give the IP address you set (or found) above. The default port for the device is 8899, use 1 for the Slave ID (note: this is only true if one inverter is present and the ID hasn't been changed.  For me I had to use 6,2,3 as that is my IDs -- see the "connecting to daisy chained" document in the wiki for details).
+- Give the IP address you set (or found) above. The default port for the device is 8899, use 1 for the Slave ID.
 
 This method allows you to use "Elevated Permissions" without needing to login.
 
