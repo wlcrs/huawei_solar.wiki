@@ -35,8 +35,8 @@ In the case of SUN2000L-(3KTL-10KTL)-M1 inverters, these are pins 2 and 4 of the
 ![image](https://github.com/wlcrs/huawei_solar/assets/108674933/e0524b03-ca09-4bd8-bab2-589eff53e234)
 
 As per the following table:
-* pins 1 & 3 are used to connect to an 'upstream' device in the RS485 chain, such as a Huawei SmartLogger or Elfin EW/EE-11, whilst;
-* pins 2 & 4 are used to connect to 'downstream' devices in the chain, such as other inverters.
+* pins 1 & 3 are used to connect to 'downstream' devices in the chain, such as other inverters, whilst;
+* pins 2 & 4 are used to connect to an 'upstream' device in the RS485 chain, such as a Huawei SmartLogger or Elfin EW/EE-11.
 
 ![image](https://github.com/wlcrs/huawei_solar/assets/108674933/8f7e8b71-68c6-40eb-af28-a0d11e5846a3)
 
