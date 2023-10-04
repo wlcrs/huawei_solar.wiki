@@ -68,7 +68,7 @@ template:
       unique_id: inverters_total_daily_yield
       unit_of_measurement: "kWh"
       device_class: "energy"
-      state_class: total
+      state_class: total_increasing
       # Note: total used instead of total_increasing in case of negative yield on L1 / M1 inverters overnight
       state: "{{ (states('sensor.inverter_daily_yield_1') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
 
