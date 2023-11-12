@@ -88,20 +88,22 @@ These are the lines to add in the `configuration.yaml` file in the `sensors` sec
 ```yaml
 template:
   - sensor:
-      - name: energy_pv
-        friendly_name: "PV Energy"
+      - name: "energy_pv"
         unique_id: "PV Energy"
-        value_template: "{{ (states('sensor.inverter_total_yield') | float) - (states('sensor.battery_total_discharge') | float) + (states('sensor.battery_total_charge') | float)}}"
-        device_class: energy      
-        state_class: total
-        unit_of_measurement: kWh
-      - name: energy_pv_daily
-        friendly_name: "PV Energy daily"
-        unique_id: "PV Energy daily"
-        value_template: "{{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.battery_day_discharge') | float) + (states('sensor.battery_day_charge') | float)}}"
+        state: >
+          {{ (states('sensor.inverter_total_yield') | float) - (states('sensor.battery_total_discharge') | float) + (states('sensor.battery_total_charge') | float) }}
         device_class: energy
-        state_class: total
-        unit_of_measurement: kWh
+        state_class: total_increasing
+        unit_of_measurement: 'kWh'
+
+      - name: "energy_pv_daily"
+        unique_id: "PV Energy daily"
+        state: >
+          {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.battery_day_discharge') | float) + (states('sensor.battery_day_charge') | float) }}
+        device_class: energy
+        state_class: total_increasing
+        unit_of_measurement: 'kWh'
+
 ```
 
 Note that during the night, because of inverter's power loss, those values should be negative. 
