@@ -9,7 +9,7 @@ If you're getting started, then have a look at [Connecting to the inverter](http
 
 Once you've managed to get this integration running, we would appreciate it if you document your installation on [Confirmed Firmware](https://github.com/wlcrs/huawei_solar/wiki/Confirmed-firmware).
 
-If you're interested in creating some fancy graphs of your power generation and consumption, you can draw some inspiration from [Visualisations](https://github.com/wlcrs/huawei_solar/wiki/Visualisations) and [Dashboards](https://github.com/wlcrs/huawei_solar/wiki/Dashboards).
+If you're interested in creating some fancy graphs of your power generation and consumption, you can draw some inspiration from [Visualisations](https://github.com/wlcrs/huawei_solar/wiki/Visualisations).
 
 If you want to adapt the power output of your inverter (for example because you have a dynamically priced electricity contract), you can use the [Active Power Control services](https://github.com/wlcrs/huawei_solar/wiki/Changing-Active-Power-Control) of this integration.
 
@@ -23,3 +23,7 @@ If your installation includes a battery, you'll want to read some more informati
 ## Advanced subjects
 
 - [Defining custom sensors](https://github.com/wlcrs/huawei_solar/wiki/Defining-custom-sensors)
+
+## Related projects
+
+[Power, Energy and Economy Sensors](https://github.com/JensenNick/huawei_solar_pees) is a collection of sensors created by Nick Jenssen which showcase how data coming from two inverters, a battery and a power meter is combined and enriched to give an overview of the actual cost of the electricity usage compared to a scenario where the PV installation is absent.
