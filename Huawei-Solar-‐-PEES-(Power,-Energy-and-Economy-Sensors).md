@@ -1,4 +1,4 @@
-Dear forum<br>
+Dear forum
 The time has come where I "dare" to share my work with those of you who might be interested. I have created a series of sensors for Home Assistant that work together with the Huawei Solar integration developed by wlcrs and MTrab's Energy Data Service integration.
 
 The sensors will give you the real energy flows between your home, the solar panel, the battery and the grid. They will be able to keep track of how much energy and how much money you are saving - both on your system and on your battery. There are sensors that keep track of your current purchase from the grid against what you would otherwise have purchased, including charging and discharging the battery and what you would have received for the sale of the production you send directly to the battery.
