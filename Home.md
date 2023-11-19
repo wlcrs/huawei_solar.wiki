@@ -9,7 +9,7 @@ If you're getting started, then have a look at [Connecting to the inverter](http
 
 Once you've managed to get this integration running, we would appreciate it if you document your installation on [Confirmed Firmware](https://github.com/wlcrs/huawei_solar/wiki/Confirmed-firmware).
 
-If you're interested in creating some fancy graphs of your power generation and consumption, you can draw some inspiration from [Visualisations](https://github.com/wlcrs/huawei_solar/wiki/Visualisations).
+If you're interested in creating some fancy graphs of your power generation and consumption, you can draw some inspiration from [Visualisations](https://github.com/wlcrs/huawei_solar/wiki/Visualisations) and [Dashboards](https://github.com/wlcrs/huawei_solar/wiki/Dashboards).
 
 If you want to adapt the power output of your inverter (for example because you have a dynamically priced electricity contract), you can use the [Active Power Control services](https://github.com/wlcrs/huawei_solar/wiki/Changing-Active-Power-Control) of this integration.
 
