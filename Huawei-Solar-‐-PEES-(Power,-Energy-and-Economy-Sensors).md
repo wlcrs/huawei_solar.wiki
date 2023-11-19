@@ -3,7 +3,7 @@ The time has come where I "dare" to share my work with those of you who might be
 
 The sensors will give you the real energy flows between your home, the solar panel, the battery and the grid. They will be able to keep track of how much energy and how much money you are saving - both on your system and on your battery. There are sensors that keep track of your current purchase from the grid against what you would otherwise have purchased, including charging and discharging the battery and what you would have received for the sale of the production you send directly to the battery.
 
-All in all, these sensors allow you to accurately track how much you have saved and when your system is paid off. I have created a fairly thorough README (albeit in English - as that is the language I "operate in" when using HA).
+All in all, these sensors allow you to accurately track how much you have saved and when your system is paid off. I have created a fairly thorough README.
 
 Not much is currently made of the "graphical" output in the form of graphs etc. It has not been my focus.
 
