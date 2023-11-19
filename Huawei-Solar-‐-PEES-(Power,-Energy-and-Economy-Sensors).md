@@ -7,7 +7,7 @@ All in all, these sensors allow you to accurately track how much you have saved 
 
 Not much is currently made of the "graphical" output in the form of graphs etc. It has not been my focus.
 
-However, it comes with some caveats. 1) I am not a programmer nor am I a super user in Home Assistant / YAML. 2) I have up to this point struggled with the summation of a single energy sensor (total), I think it's fixed, but I'm not 100% sure. 3) It's a lot of (but simple) sensors, so I don't know if it could affect your machine's performance. There was probably more..., but I think you get the idea.
+However, it comes with some caveats. 1) I am not a programmer nor am I a super user in Home Assistant / YAML. 2) I have up to this point struggled with the summation of a single energy sensor (total), I think it's fixed, but I'm not 100% sure. 3) It's a lot of (but simple) sensors, so I don't know if it could affect your machine's performance. There is probably more..., but I think you get the idea.
 
 Of course, I welcome criticism and constructive input - I'd love to hear what you think and if it can be used, but I am and will remain a "happy amateur". 
 
