@@ -27,4 +27,4 @@ If your installation includes a battery, you'll want to read some more informati
 ## Related projects
 
 * [Alternative HA Energy Dashboard](https://github.com/wlcrs/huawei_solar/wiki/Dashboards) is a collection of visualizations created by Joerg Heinemann. It gives a very detailed graphical overview of power flows and energy usage.
-* [Power, Energy and Economy Sensors](https://github.com/JensenNick/huawei_solar_pees) is a collection of sensors created by Nick Jensen which showcase how data coming from two inverters, a battery and a power meter is combined and enriched to give an overview of the actual cost of the electricity usage compared to a scenario where the PV installation is absent.
+* [Power, Energy and Economy Sensors](https://github.com/JensenNick/huawei_solar_pees) is a collection of custom sensors created by Nick Jensen which showcase how data coming from two inverters, a battery and a power meter is combined and enriched to give you all the actual energy flows and actual cost of the electricity usage compared to a scenario where the PV installation is absent.
