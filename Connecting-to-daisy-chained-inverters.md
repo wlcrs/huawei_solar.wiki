@@ -46,6 +46,11 @@ template:
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.inverter_input_power_1') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
+      availability: >-
+        {{ (states('sensor.inverter_input_power_1')|is_number)
+            and (states('sensor.inverter_input_power_2')|is_number)
+              and (states('sensor.inverter_input_power_3')|is_number) }}
+
 
   - sensor:
     - name: "Batteries State of Capacity"
@@ -54,6 +59,11 @@ template:
       device_class: "battery"
       state_class: measurement
       state: "{{ (((states('sensor.battery_state_of_capacity_1') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
+      availability: >-
+        {{ (states('sensor.battery_state_of_capacity_1')|is_number)
+            and (states('sensor.battery_state_of_capacity_2')|is_number) 
+              and (states('sensor.battery_state_of_capacity_3')|is_number) }}
+
 
   - sensor:
     - name: "Batteries Charge Discharge Power"
@@ -62,6 +72,11 @@ template:
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_2') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
+       availability: >-
+         {{ (states('sensor.battery_charge_discharge_power_1')|is_number)
+             and (states('sensor.battery_charge_discharge_power_2')|is_number) 
+               and (states('sensor.battery_charge_discharge_power_3')|is_number) }}
+
 
   - sensor:
     - name: "Inverters Total Daily Yield"
@@ -69,8 +84,12 @@ template:
       unit_of_measurement: "kWh"
       device_class: "energy"
       state_class: total_increasing
-      # Note: total used instead of total_increasing in case of negative yield on L1 / M1 inverters overnight
       state: "{{ (states('sensor.inverter_daily_yield_1') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
+      availability: >-
+        {{ (states('sensor.inverter_daily_yield_1')|is_number)
+            and (states('sensor.inverter_daily_yield_2')|is_number) 
+              and (states('sensor.inverter_daily_yield_3')|is_number) }}
+
 
   # Shows the combined current Active Power of all inverters, in Watts
   - sensor:
@@ -80,14 +99,25 @@ template:
       device_class: "power"
       state_class: measurement
       state: "{{ (states('sensor.inverter_active_power_1') | float) + (states('sensor.inverter_active_power_2') | float) + (states('sensor.inverter_active_power_3') | float)}}"
+      availability: >-
+        {{ (states('sensor.inverter_active_power_1')|is_number)
+            and (states('sensor.inverter_active_power_2')|is_number) 
+              and (states('sensor.inverter_active_power_3')|is_number) }}
 
   # Shows the calculated current load, in Watts
   - sensor:
-    - name: "Power Meter Active Load"
-      unique_id: power_meter_active_load
+    - name: "House Consumption Power"
+      unique_id: house_consumption_power
       unit_of_measurement: "W"
+      icon: mdi:solar-power
       device_class: "power"
       state_class: measurement
-      state: "{{ ( (states('sensor.inverters_active_power') | int ) - (states('sensor.power_meter_active_power_1') | int )) }}"
+      state: >-
+        {% set inv_active_power = states('sensor.inverters_active_power')|float(0) %}
+        {% set pm_active_power = states('sensor.power_meter_active_power')|float(0) %}
+        {{ (inv_active_power - pm_active_power)|float(0)|round(0) }}
+      availability: >-
+        {{ (states('sensor.inverters_active_power')|is_number)
+            and (states('sensor.power_meter_active_power')|is_number) }}
 
 ```
