@@ -1,8 +1,7 @@
 This sensors report only the current charge power or current discharge power of the Battery. Usefull for making nice graphs.
 
 
-```
-yaml
+```yaml
   # Sensor that reports the battery charge power
   - sensor:
     - name: "Battery Charge Only"
