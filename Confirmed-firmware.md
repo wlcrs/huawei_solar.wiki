@@ -44,3 +44,4 @@
 | SUN2000 | SUN2000-20KTL-M2 | V100R001C00SPC156 | No | No | No Dongle  | No | No | Modbus Serial Connection
 | SUN2000 | SUN2000-17KTL-M2 | V200R001C00SPC133 | SDongleA-05 | N/A | Option B  | 502 | 1 | Via FE, without elevated permissions, DHCP reserved IP Address.
 | SUN2000 | SUN2000-5KTL-L1 | V200R001C00SPC133 | No | No | No Dongle  | No | No | Modbus Serial Connection
+| SUN2000 | SUN2000-4KTL-L1 | V200R001C00SPC130 | No | No | No Dongle | 6607 | 0 | WiFi via home network, without elevated permissions, DHCP reserved IP Address.|
