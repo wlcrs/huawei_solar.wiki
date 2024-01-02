@@ -18,11 +18,5 @@ This sensors report only the current charge power or current discharge power of 
       unit_of_measurement: "W"
       device_class: power
       state_class: measurement
-      state: >-
-        {% set batterypower = states('sensor.battery_charge_discharge_power') | float %}
-        {% if batterypower < (0) %}
-          {{ batterypower * -1 }}
-        {% else %}
-          {{ 0 }}
-        {% endif %}
+      state: "{{ -min(0, states('sensor.battery_charge_discharge_power') | float(0)) }}"
 ```
