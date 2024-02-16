@@ -45,9 +45,9 @@ template:
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
-      state: "{{ (states('sensor.inverter_input_power_1') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
+      state: "{{ (states('sensor.inverter_input_power') | float) + (states('sensor.inverter_input_power_2') | float) + (states('sensor.inverter_input_power_3') | float)}}"
       availability: >-
-        {{ (states('sensor.inverter_input_power_1')|is_number)
+        {{ (states('sensor.inverter_input_power')|is_number)
             and (states('sensor.inverter_input_power_2')|is_number)
               and (states('sensor.inverter_input_power_3')|is_number) }}
 
@@ -58,9 +58,9 @@ template:
       unit_of_measurement: "%"
       device_class: "battery"
       state_class: measurement
-      state: "{{ (((states('sensor.battery_state_of_capacity_1') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
+      state: "{{ (((states('sensor.battery_state_of_capacity') | float) + (states('sensor.battery_state_of_capacity_2') | float) + (states('sensor.battery_state_of_capacity_3') | float))/3) | round(2)}}"
       availability: >-
-        {{ (states('sensor.battery_state_of_capacity_1')|is_number)
+        {{ (states('sensor.battery_state_of_capacity')|is_number)
             and (states('sensor.battery_state_of_capacity_2')|is_number) 
               and (states('sensor.battery_state_of_capacity_3')|is_number) }}
 
@@ -71,9 +71,9 @@ template:
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
-      state: "{{ (states('sensor.battery_charge_discharge_power_1') | float) + (states('sensor.battery_charge_discharge_power_2') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
+      state: "{{ (states('sensor.battery_charge_discharge_power') | float) + (states('sensor.battery_charge_discharge_power_2') | float) + (states('sensor.battery_charge_discharge_power_3') | float)}}"
        availability: >-
-         {{ (states('sensor.battery_charge_discharge_power_1')|is_number)
+         {{ (states('sensor.battery_charge_discharge_power')|is_number)
              and (states('sensor.battery_charge_discharge_power_2')|is_number) 
                and (states('sensor.battery_charge_discharge_power_3')|is_number) }}
 
@@ -84,9 +84,9 @@ template:
       unit_of_measurement: "kWh"
       device_class: "energy"
       state_class: total_increasing
-      state: "{{ (states('sensor.inverter_daily_yield_1') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
+      state: "{{ (states('sensor.inverter_daily_yield') | float) + (states('sensor.inverter_daily_yield_2') | float) + (states('sensor.inverter_daily_yield_3') | float)}}"
       availability: >-
-        {{ (states('sensor.inverter_daily_yield_1')|is_number)
+        {{ (states('sensor.inverter_daily_yield')|is_number)
             and (states('sensor.inverter_daily_yield_2')|is_number) 
               and (states('sensor.inverter_daily_yield_3')|is_number) }}
 
@@ -98,9 +98,9 @@ template:
       unit_of_measurement: "W"
       device_class: "power"
       state_class: measurement
-      state: "{{ (states('sensor.inverter_active_power_1') | float) + (states('sensor.inverter_active_power_2') | float) + (states('sensor.inverter_active_power_3') | float)}}"
+      state: "{{ (states('sensor.inverter_active_power') | float) + (states('sensor.inverter_active_power_2') | float) + (states('sensor.inverter_active_power_3') | float)}}"
       availability: >-
-        {{ (states('sensor.inverter_active_power_1')|is_number)
+        {{ (states('sensor.inverter_active_power')|is_number)
             and (states('sensor.inverter_active_power_2')|is_number) 
               and (states('sensor.inverter_active_power_3')|is_number) }}
 
