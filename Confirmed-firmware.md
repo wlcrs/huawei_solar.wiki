@@ -2,6 +2,7 @@
 
 | Inverter series | Inverter model | Firmware | Smart Dongle | Firmware | Connection mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SUN2000 | SUN2000-3KTL-M1 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC133| Option B | 502 | 1 | Needed to downgrade to HA OS 11.4 |
 | SUN2000 | SUN2000-4.6KTL-L1 | V200R001C00SPC132| No | No | Option A | 6607 | 0 | Inverter internal wifi connected to rasp
 | SUN2000 | SUN2000-3.68KTL-L1 | V200R001C00SPC130 | N/A | N/A | Option A | 6607 | 0 | Built-in Inverter WiFi to RPi 4 HA Wlan0 |
 | SUN2000 | SUN2000-10KTL-M1 | V100R001C00SPC153 | SDongleA-05 | V100R001C00SPC133| Option B | 502 | 1 |needed to fix requirements in manifest.json (huawei-solar==2.2.6)|
