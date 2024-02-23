@@ -162,7 +162,7 @@ template:
             {% endif %}       
           {% else %}          
             {% if bat > 0 %} {{ out }}       
-            {% else %} {{ out + bat | abs }} 
+            {% else %} {{ out - bat | abs }} 
             {% endif %}       
           {% endif %}         
         {% else %} 0                                                             
