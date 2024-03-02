@@ -1,4 +1,6 @@
 # Confirmed firmware versions
+_**Note:** Sorted by 1 phase vs 3 phase, then by the model (smaller to larger) and within the same model, then sorted from oldest to newest firmware._
+
 
 | Inverter series | Inverter model | Firmware | Smart Dongle | Firmware | Connection mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
