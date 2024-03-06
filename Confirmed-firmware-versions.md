@@ -15,6 +15,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-4KTL-L1 | V200R001C00SPC130 | No | N/A | | | Option A | 6607 | 1 | Dongle WiFi via home network|
 | SUN2000-4.6KTL-L1 | V200R001C00SPC132| No | N/A | | | Option A | 6607 | 0 | Inverter internal WiFi connected to rasp |
 | SUN2000-5KTL-L1 | V200R001C00SPC125 | No | N/A | | | Option A | 6607 | 0 | Battery and meter were also detected |
+| SUN2000-5KTL-L1 | V200R001C00SPC132 | sDongleA-05 | V200R022C10SPC108 | Yes | V100R002C00SPC122 | [Option B](https://user-images.githubusercontent.com/2150060 | 502 | | 2 X 5kW inverters. Intermittent connection drop outs |
 | SUN2000-5KTL-L1 | V200R001C00SPC133 | sDongleA-05 | V100R001C00SPC130 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1,16 | Second Inverter SUN2000-3.68KTL-L1 (Slave 16), Dongle Ethernet via home network |
 | SUN2000-5KTL-L1 | V200R001C00SPC133 | No | N/A | | | Option A  | No | No | Modbus Serial Connection |
 | SUN2000-6KTL-L1 | V200R001C00SPC107 | No | N/A | | | Option A | 502 | 0 | Inverter's internal WiFi connection. |
