@@ -1,5 +1,3 @@
-# Confirmed firmware versions
-
 _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 
 
