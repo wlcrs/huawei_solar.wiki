@@ -24,6 +24,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-6KTL-L1 | V200R001C00SPC130 | No | N/A | | | Option A | 6607 | 0 |Built-in WiFi |
 | SUN2000-6KTL-L1 | V200R001C00SPC130 | No | N/A | | | Option A | 6607 | 0 | Inverter Wifi connected to home network. Hotspot disabled. Elevated login (installer) fully works allowing battery levels setup. Home assistant running on a VM. |
 | SUN2000-6KTL-L1 | V200R001C00SPC132 | No | N/A | | | [Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 |Built-in WiFi |
+| SUN2000-6KTL-L1 | V200R001C00SPC138 | sDongleA-05 | V200R022C10SPC108 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 0 | Dongle Ethernet via home network |
 
 
 ***
