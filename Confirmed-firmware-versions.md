@@ -68,8 +68,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 ## Three Phase - SUN2000 MB0 Hybrid
 | Inverter model | Firmware | Smart Dongle | Firmware | LUNA ESS | Firmware | Connection Mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PLACE | HOLDER | ENTRY | PENDING | FIRST | SUBMISSION | --- | --- | --- | --- |
-| SUN2000-xxKTL-MB0 | V200R023C10SPC201 | sDongleA-05| V200R022C10SPC110 | | | Option B | 502 | 1 | Dongle WiFi via home network |
+| SUN2000-15KTL-MB0 | V200R023C10SPC200 | sDongleA-05| V100R001COQSPC125 | | | Option B | 502 | 1 | Dongle on LAN /FE |
 
 
 ***
