@@ -34,6 +34,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-6KTL-M0 | V100R001C00SPC148 | sDongleA-05 | V100R001C00SPC123 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | FE LAN connection. Tested on v1.2.0b7 |
 | SUN2000-10KTL-M0 | V100R001C00SPC141 | sDongleA-05 | V100R001C00SPC126 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 |  |
 | SUN2000-17KTL-M0| V100R001C00SPC146 |sDongleA-05 |V100R001C00SPC130 | | | Option B |502 |1|Dongle WiFi connection|
+| SUN2000-17KTL-M0| V100R001C00SPC153 |sDongleA-05 |V100R001C00SPC127 | | | Option B |502 |1|Dongle WiFi connection|
 | SUN2000-25K-MB0 | V200R023C10SPC111 | SDongleA-05 | V200R022C10SPC108 | | | Option B | 502 | 2 | FE LAN connection |
 
 ***
