@@ -6,7 +6,12 @@ This integration supports two connection modes to SUN2000 inverters:
   * [to a Modbus RTU-to-TCP bridge device](#serial-connection-to-a-modbus-rtu-to-tcp-bridge) 
 - [network connection](#network-connection)
 
-⚠**Warning**⚠: The SDongleA-05 and SDongleA-FE dongles interfere with devices connected to the RS485A1 and RS485B1 pins on the inverter. If your inverter has such a dongle installed you cannot use a serial connection option. We recommend connecting to the Modbus-TCP port exposed by that dongle instead.
+⚠**Warnings for installations with SDongleA**⚠: 
+
+- If your installation contains multiple inverters *and* a battery, the SDongle seems to regulate a part of how the inverters and battery interact. Removing the SDongle will [degrade your installations performance](https://github.com/wlcrs/huawei_solar/issues/714). 
+- The SDongleA-05 and SDongleA-FE dongles interfere with devices connected to the RS485A1 and RS485B1 pins on the inverter.
+
+If your inverter has such a dongle installed you cannot use a serial connection option. We recommend connecting to the Modbus-TCP port exposed by that dongle instead.
 
 ## Serial connection to USB port
 
@@ -130,7 +135,7 @@ Depending on your inverter model, the presence of a dongle and the firmware vers
 
 With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. 
 
-You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). Detailed guide: https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264
+You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). [Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
 
 Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
 
