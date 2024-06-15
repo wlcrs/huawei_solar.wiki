@@ -9,6 +9,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-3KTL-L1 | V200R001C00SPC138 | No | n/a | Yes | V100R002C00SPC127 | [Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | | 0 | 2x5kWh, Internal WiFi connected to home network |
 | SUN2000-3.68KTL-L1 | V200R001C00SPC124 | No | N/A |  | |[Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 | | | Built-in WiFi to HA dongle |
 | SUN2000-3.68KTL-L1 | V200R001C00SPC130 | No | N/A | | |Option A | 6607 | 0 | Built-in Inverter WiFi to RPi 4 HA WLAN0 |
+| SUN2000-4KTL-L1 | V200R001C00SPC141 | No | N/A |Yes |V100R002C00SPC127 | Option A | 6607 | 0 | Inverter internal WiFi connected to Raspberry |
 | SUN2000-4KTL-L1 | V200R001C00SPC125 | No | N/A | | | Option A | 6607 | 0 | Inverter internal WiFi connected to Raspberry |
 | SUN2000-4KTL-L1 | V200R001C00SPC127 | No | N/A | | | Option A | 6607 | 0 | Inverter internal WiFi connected to Raspberry |
 | SUN2000-4KTL-L1 | V200R001C00SPC130 | No | N/A | | | Option A | 6607 | 0 | WiFi via home network, without elevated permissions, DHCP reserved IP Address.|
