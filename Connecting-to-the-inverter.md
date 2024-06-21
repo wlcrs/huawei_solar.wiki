@@ -15,7 +15,7 @@ If your inverter has such a dongle installed you cannot use a serial connection 
 
 ## Serial connection to USB port
 
-To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://s.click.aliexpress.com/e/_DddQ7Ib) or [Amazon.de](https://amzn.to/4djKE36).
+To use the direct serial connection, you need an "USB to RS485 converter". These can be obtained relatively inexpensively, for example on [AliExpress](https://s.click.aliexpress.com/e/_Dnp3DiX) or [Amazon.de](https://amzn.to/4djKE36).
 
 ![usb-to-rs485](https://user-images.githubusercontent.com/2150060/179545465-9536045a-7fd8-4d2e-8678-ecd24f9eeb7c.jpg)
 
