@@ -56,6 +56,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-6KTL-M1 | V100R001C00SPC155 | SPC330 | sDongleA-05 | V200R022C10SPC108 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)  | 502 | 0 | Dongle WiFi via home network
 | SUN2000-6KTL-M1 | V100R001C00SPC155 | SPC330 | sDongleA-05 | V200R022C10SPC110 | No | N/A | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)  | 502 | 2,1 | Dongle WiFi via home network
 | SUN2000-6KTL-M1 | V100R001C00SPC160 | SPC330 | sDongleA-05 | V200R022C10SPC110 | No | N/A | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)  | 502 | 2,1 | Dongle WiFi via home network
+| SUN2000-6KTL-M1 | V100R001C00SPC165 | SPC330 | sDongleA-05 | V200R022C10SPC110 | No | N/A | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)  | 502 | 2,1 | Dongle WiFi via home network
 | SUN2000-8KTL-M1 | V100R001C00SPC146 | | sDongleA-05 | V100R001C00SPC125 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle WiFi via home network |
 | SUN2000-8KTL-M1 | V100R001C00SPC148 | | sDongleA-05 | V100R001C00SPC133 | | | Option B | 502 | 1 |Dongle WiFi via home network|
 | SUN2000-8KTL-M1 | V100R001C00SPC153 | | sDongleA-05 | V100R001C00SPC133 | | | Option B | 502 | 2 | Dongle on separated WiFi |
