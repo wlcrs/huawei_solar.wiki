@@ -6,6 +6,8 @@ Input Yield = Daily Yield - Battery Day Discharge + Battery Day Charge
 
 However, this simple computation can mean that the input yield value decreases slightly throughout the day, as the 'Battery Day Discharge' value can decrease a bit more than the 'Daily Yield' decreases. This makes it unsuitable for usage in the Home Assistant Energy Dashboard, as this expects a monotonically increasing value.
 
+Moreover, when charging from the grid, this computation will also lead to incorrect results. On this page we discuss other possibilities to estimate the actual yield from the solar panels.
+
 ## Computing the 'Daily Solar Yield'
 
 By 'Daily Solar Yield' we mean the yield of your solar panels, minus any efficiency losses by the inverter.
@@ -106,5 +108,8 @@ template:
 
 ```
 
-Note that during the night, because of inverter's power loss, those values should be negative. 
+> [!NOTE]  
+> During the night, because of inverter's power loss, those values should be negative. 
 
+> [!WARNING]
+> This solution will yield incorrect results when charging from the grid.
