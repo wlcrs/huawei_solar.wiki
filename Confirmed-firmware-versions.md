@@ -78,6 +78,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | Inverter model | Firmware | MBUS | Smart Dongle | Firmware | LUNA ESS | Firmware | Connection Mode | Port | Slave | Comment |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SUN2000-15K-MB0 | V200R023C10SPC200 | | sDongleA-05| V100R001COQSPC125 | | | Option B | 502 | 1 | Dongle on LAN /FE |
+| SUN2000-17K-MB0 | V200R023C10SPC206 | | | | | | Modbus | 502 | 1 | Modbus-to-WiFi via EW-11 |
 | SUN2000-20K-MB0 | V200R023C10SPC201 | | sDongleA-05| V200R022C10SPC114 | | | Option B | 502 | 1 | Dongle on LAN /FE |
 | SUN2000-20K-MB0 | V200R023C10SPC201 | | EMMA| V200R023C10SPC206 | | | Option B | 502 | 1 | EMMA Modbus TCP |
 | SUN2000-25K-MB0 | V200R023C10SPC111 | | SDongleA-05 | V200R022C10SPC108 | | | Option B | 502 | 2 | FE LAN connection |
