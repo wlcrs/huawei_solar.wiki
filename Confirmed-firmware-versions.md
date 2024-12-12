@@ -90,7 +90,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-5K-MAP0 | No | Reported | Installs | | | | | | | |
 | SUN2000-6K-MAP0 | No | Reported | Installs | | | | | | | |
 | SUN2000-8K-MAP0 | No | Reported | Installs | | | | | | | |
-| SUN2000-10K-MAP0 | No | Reported | Installs | | | | | | | |
+| SUN2000-10K-MAP0 | V200R024C00SPC100 | | SDongleA-05 | V200R022C10SPC110 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle Ethernet via home network |
 | SUN2000-12K-MAP0 | No | Reported | Installs | | | | | | | |
 
 
