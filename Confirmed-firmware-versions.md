@@ -74,7 +74,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-10KTL-M1 | V100R001C00SPC153 | | sDongleA-05 | V100R001C00SPC125 | | | Option B | 502 | 1 | Dongle via LAN connected, elevated permissions, DHCP reserved IP Address|
 | SUN2000-10KTL-M1 | V100R001C00SPC165 | | sDongleA-05 | V200R022C10SPC118 | 10 kWh | V100R002C00SPC624 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 0 or 1 | several tries did not work, reopening of the setup popup solved the issue |
 | SUN2000-10KTL-M1 | V100R001C00SPC161 | | sDongleA-05 | V100R001C00SPC125 |  |  | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 16 | Dongle via LAN connected, elevated permissions |
-
+| SUN2000-10KTL-M1 | V100R001C00SPC167 | | EMMA-A02 | V100R024C00SPC102 | LUNA 2000 S0 10 kWh | V100R002C00SPC629 |  | 502 | 16 | EMMA connected with FE (WAN port) |
 ***
 ## Three Phase - SUN2000 MB0 Hybrid
 | Inverter model | Firmware | MBUS | Smart Dongle | Firmware | LUNA ESS | Firmware | Connection Mode | Port | Slave | Comment |
