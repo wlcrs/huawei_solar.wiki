@@ -129,17 +129,17 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 ## Network connection
 
-Depending on your inverter model, the presence of a dongle and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
+Depending on your inverter model, the presence of a dongle or an EMMA-02 and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
 
 ### Via the IP with which the inverter is directly connected to your home network
 
-With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. 
+With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. This feature is working on the new SUN2000MAP.
 
-You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions). [Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
+You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions, this port is used by the new EMMA-02 and slave id is usually 3). [Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
 
 Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
 
-### Connect to the Modbus TCP port exposed by your dongle on your home network
+### Connect to the Modbus TCP port exposed by your dongle or your EMMA on your home network
 
 Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
 
