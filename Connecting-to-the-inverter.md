@@ -148,7 +148,7 @@ You need to enable "Local O&M" in "Settings" -> "Router connection settings" in 
 
 [Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
 
-> [!TIP
+> [!TIP]
 > Please make sure to assign your inverter a static IP in your router, as otherwise you will need to re-configure the integration every time the IP dynamically allocated IP-address changes. 
 
 ### Via the IP of your EMMA
