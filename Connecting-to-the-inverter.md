@@ -144,15 +144,20 @@ D. [Via the SUN2000 built-in AP](#connect-to-the-inverter-ap-sun2000-serial_no-w
 
 With firmware versions released in Q4 of 2022 for the SUN2000L it is once again possible to connect to the inverter on the IP with which your inverter is connected to your home network. This feature is seemingly not available for the SUN2000MA. This feature is working on the new SUN2000MAP.
 
-You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502 (for older firmware versions, this port is used by the new EMMA-02 and slave id is usually 3). [Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
+You need to enable "Local O&M" in "Settings" -> "Router connection settings" in the "Device Commissioning" part of the FusionSolar App. This needs to be done using an Installer account. (Note that this toggle is somewhat buggy, and possibly needs multiple tries to effectively enable it. Make sure to use the latest version of the app). This will open port 6607 (for firmware versions starting from December 2021) or port 502. 
 
-Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
+[Detailed 'Modbus TCP Guide'](https://forum.huawei.com/enterprise/en/modbus-tcp-guide/thread/667250677153415168-667213868771979264)
+
+> [!TIP
+> Please make sure to assign your inverter a static IP in your router, as otherwise you will need to re-configure the integration every time the IP dynamically allocated IP-address changes. 
 
 ### Via the IP of your EMMA
 
 Activate Modbus TCP in the settings of your EMMA device. Make sure to turn TLS-encryption OFF and set the Client-IP either to the wildcard value '0.0.0.0' (=allow incoming connections from any source IP) or to the IP of your Home Assistant-device.
 
 ![emma-modbus](https://github.com/user-attachments/assets/064a1530-13cc-4398-b7b7-26ac7364ad14)
+
+Enabling this will open port 502 on your EMMA device for incoming Modbus TCP connections.
 
 Side note: if you are able, please replace the screenshot above with one that is in English with the encryption-toggle correctly disabled. 
 
@@ -270,7 +275,7 @@ A successful test looks like this:
 
 ## Troubleshooting sporadic Dongle-disconnects
 
-If you are connecing to the inverter via the Dongle connected to your home network (option B) and have the problem of sporadic but somewhat regular disconnects of about 30 minutes: the solution is to completely restarting the inverter by first turning off DC power and then AC power.
+If you are connecting to the inverter via the Dongle connected to your home network (option B) and have the problem of sporadic but somewhat regular disconnects of about 30 minutes: the solution is to completely restarting the inverter by first turning off DC power and then AC power.
 
 ## Footnotes
 
