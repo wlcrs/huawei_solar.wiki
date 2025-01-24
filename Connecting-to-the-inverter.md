@@ -1,17 +1,18 @@
 ## Overview
 
-This integration supports two connection modes to SUN2000 inverters:
-- direct serial connection to the RS485A1 and RS485B1 pins of the COM port
+This integration supports two connection modes to your Huawei Solar installation:
+- direct serial connection to the RS485A1 and RS485B1 pins of the COM port on the SUN2000 inverters
   * [to an USB-port of your Home Assistant server](#serial-connection-to-usb-port)
   * [to a Modbus RTU-to-TCP bridge device](#serial-connection-to-a-modbus-rtu-to-tcp-bridge) 
-- [network connection](#network-connection)
+- [network connection](#network-connection) to SUN2000 inverters, EMMA and SDongle devices
 
-⚠**Warnings for installations with SDongleA**⚠: 
-
-- If your installation contains multiple inverters *and* a battery, the SDongle seems to regulate a part of how the inverters and battery interact. Removing the SDongle will [degrade your installations performance](https://github.com/wlcrs/huawei_solar/issues/714). 
-- The SDongleA-05 and SDongleA-FE dongles interfere with devices connected to the RS485A1 and RS485B1 pins on the inverter.
-
-If your inverter has such a dongle installed you cannot use a serial connection option. We recommend connecting to the Modbus-TCP port exposed by that dongle instead.
+> [!WARNING]
+> ⚠**Warnings for installations with SDongleA**⚠: 
+>
+> - If your installation contains multiple inverters *and* a battery, the SDongle seems to regulate a part of how the inverters and battery interact. Removing the SDongle will [degrade your installations performance](https://github.com/wlcrs/huawei_solar/issues/714). 
+> - The SDongleA-05 and SDongleA-FE dongles interfere with devices connected to the RS485A1 and RS485B1 pins on the inverter.
+>
+> If your inverter has such a dongle installed you cannot use a serial connection option. We recommend connecting to the Modbus-TCP port exposed by that dongle instead.
 
 ## Serial connection to USB port
 
@@ -129,7 +130,12 @@ This method allows you to use "Elevated Permissions" without needing to login.
 
 ## Network connection
 
-Depending on your inverter model, the presence of a dongle or an EMMA-02 and the firmware version, there are one or more possible ways on which the Modbus-TCP port can be exposed by your inverter.
+Depending on your inverter model, the presence of a dongle or an EMMA-02 and the firmware version, there are one or more possible ways via which your Huawei Solar installation can be accessed over Modbus-TCP:
+
+A. [Via the IP to which the SUN2000 inverter is connected to your home network](#via-the-ip-with-which-the-inverter-is-directly-connected-to-your-home-network)
+B. [Via an EMMA](#via-the-ip-of-your-emma)
+C. [Via an SDongle](#via-the-ip-of-your-sdongle) 
+D. [Via the SUN2000 built-in AP](#connect-to-the-inverter-ap-sun2000-serial_no-wifi)
 
 ### Via the IP with which the inverter is directly connected to your home network
 
@@ -139,13 +145,23 @@ You need to enable "Local O&M" in "Settings" -> "Router connection settings" in 
 
 Please make sure to assign your inverter a static IP in your router, as changing the IP is not supported in the integration. 
 
-### Connect to the Modbus TCP port exposed by your dongle or your EMMA on your home network
+### Via the IP of your EMMA
+
+Activate Modbus TCP in the settings of your EMMA device. Make sure to turn TLS-encryption OFF and set the Client-IP either to the wildcard value '0.0.0.0' (=allow incoming connections from any source IP) or to the IP of your Home Assistant-device.
+
+![emma-modbus](https://github.com/user-attachments/assets/064a1530-13cc-4398-b7b7-26ac7364ad14)
+
+Side note: if you are able, please replace the screenshot above with one that is in English with the encryption-toggle correctly disabled. 
+
+### Via the IP of your SDongle 
+
+> [!IMPORTANT]
+> Connections via a Huawei Dongle are noticeably more unreliable than other options. We therefore recommend AGAINST this option if possible.
 
 Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
 
-⚠**Warning**⚠: connections via a Huawei Dongle are noticeably more unreliable than other options. We therefore recommend AGAINST this option if possible.
-
-⚠**Note**⚠: when the dongle is unable to connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
+> [!NOTE]
+> When the dongle is unable to connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
 
 
 ![connecting with a dongle](https://user-images.githubusercontent.com/2150060/186599647-0fccf22c-30d3-4510-a83c-b93ebeb65e3e.png)
