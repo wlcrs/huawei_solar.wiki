@@ -133,8 +133,11 @@ This method allows you to use "Elevated Permissions" without needing to login.
 Depending on your inverter model, the presence of a dongle or an EMMA-02 and the firmware version, there are one or more possible ways via which your Huawei Solar installation can be accessed over Modbus-TCP:
 
 A. [Via the IP to which the SUN2000 inverter is connected to your home network](#via-the-ip-with-which-the-inverter-is-directly-connected-to-your-home-network)
+
 B. [Via an EMMA](#via-the-ip-of-your-emma)
+
 C. [Via an SDongle](#via-the-ip-of-your-sdongle) 
+
 D. [Via the SUN2000 built-in AP](#connect-to-the-inverter-ap-sun2000-serial_no-wifi)
 
 ### Via the IP with which the inverter is directly connected to your home network
