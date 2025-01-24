@@ -155,8 +155,7 @@ You need to enable "Local O&M" in "Settings" -> "Router connection settings" in 
 
 Activate Modbus TCP in the settings of your EMMA device. Make sure to turn TLS-encryption OFF and set the Client-IP either to the wildcard value '0.0.0.0' (=allow incoming connections from any source IP) or to the IP of your Home Assistant-device.
 
-![emma-modbus](https://github.com/user-attachments/assets/064a1530-13cc-4398-b7b7-26ac7364ad14)
-
+![emma-modbus](https://github.com/user-attachments/assets/2ae3198d-e434-4e86-a6f1-c4b39f76e26b)
 Enabling this will open port 502 on your EMMA device for incoming Modbus TCP connections.
 
 Side note: if you are able, please replace the screenshot above with one that is in English with the encryption-toggle correctly disabled. 
