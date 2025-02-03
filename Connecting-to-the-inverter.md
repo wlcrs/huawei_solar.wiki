@@ -53,7 +53,7 @@ This is illustrated in the following Huawei Smart Dongle wiring diagram, if an E
 
 ##  Serial Port Configuration on the Inverter
 
-Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is either `00000a` or `000000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
+Use the 'Device Commissioning' function of the FusionSolar app to login on your inverter (default password for the `installer` account is either `00000a`, `000000a`, or `0000000a`). Go to *Settings → Communication configuration → RS485_1* and make sure that the parameters are set as follows:
 
 * Baud rate: `9600`
 * Protocol type: `MODBUS`
