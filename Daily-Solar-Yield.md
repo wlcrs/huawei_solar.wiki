@@ -93,7 +93,7 @@ template:
       - name: "energy_pv"
         unique_id: "PV Energy"
         state: >
-          {{ (states('sensor.inverter_total_yield') | float) - (states('sensor.battery_total_discharge') | float) + (states('sensor.battery_total_charge') | float) }}
+          {{ (states('sensor.inverter_total_yield') | float) - (states('sensor.batteries_total_discharge') | float) + (states('sensor.batteries_total_charge') | float) }}
         device_class: energy
         state_class: total_increasing
         unit_of_measurement: 'kWh'
@@ -101,7 +101,7 @@ template:
       - name: "energy_pv_daily"
         unique_id: "PV Energy daily"
         state: >
-          {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.battery_day_discharge') | float) + (states('sensor.battery_day_charge') | float) }}
+          {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.batteries_day_discharge') | float) + (states('sensor.batteries_day_charge') | float) }}
         device_class: energy
         state_class: total_increasing
         unit_of_measurement: 'kWh'
