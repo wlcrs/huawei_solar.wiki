@@ -94,7 +94,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-5K-MAP0 | No | Reported | Installs | | | | | | | |
 | SUN2000-6K-MAP0 | No | Reported | Installs | | | | | | | |
 | SUN2000-8K-MAP0 | No | Reported | Installs | | | | | | | |
-| SUN2000-8K-MAP0 | SUN2000MA V200R024C00SPC102 | | EMMA-A02 | SmartHEMS V100R024C10SPC1002 | LUNA2000-10KW-C1 | V200R023C10SPC110 | [Via EMMA](https://github.com/wlcrs/huawei_solar/wiki/Connecting-to-the-inverter#via-the-ip-of-your-emma) | 502 | 1 | EMMA ethernet via home network |
+| SUN2000-8K-MAP0 | SUN2000MA V200R024C00SPC102 | | EMMA-A02 | SmartHEMS V100R024C10SPC1002 | LUNA2000-10KW-C1 | V200R023C10SPC110 | [Via EMMA](https://github.com/wlcrs/huawei_solar/wiki/Connecting-to-the-inverter#via-the-ip-of-your-emma) | 502 | 1 | EMMA via ModBus over TCP |
 | SUN2000-10K-MAP0 | V200R024C00SPC100 | | SDongleA-05 | V200R022C10SPC110 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle Ethernet via home network |
 | SUN2000-10K-MAP0 | V200R024C00SPC100 | SPC335 | SDongleA-05 | V200R022C10SPC121 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle Ethernet via home network |
 | SUN2000-10K-MAP0 | V200R024C00SPC100 | | EMMA-02 | SmartHEMS V100R024C00SPC102 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 3 | EMMA Ethernet via home network |
