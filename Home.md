@@ -1,7 +1,9 @@
 Welcome to the Wiki of the "Huawei Solar" integration for Home Assistant!
 
 This integration aims to expose the information and functions made available by Huawei Solar inverters directly over Modbus in Home Assistant.
-It was built with the information made available by Huawei in the [Solar Inverter Modbus Interface Definitions](https://github.com/wlcrs/huawei_solar/files/10920652/Solar.Inverter.Modbus.Interface.Definitions.v05.pdf) PDF.
+It was built with the information made available by Huawei in the [Solar Inverter Modbus Interface Definitions](https://github.com/wlcrs/huawei_solar/files/10920652/Solar.Inverter.Modbus.Interface.Definitions.v05.pdf) and  
+[SmartHEMS Modbus Interface Definitions](https://github.com/user-attachments/files/19885627/SmartHEMS.V100R024C00.MODBUS.Interface.Definitions.pdf)
+PDFs.
 
 
 ## Getting Started
