@@ -116,6 +116,13 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-17KTL-M2 | V200R001C00SPC133 | | sDongleA-05 | N/A | Option B  | 502 | 1 | Via FE, without elevated permissions, DHCP reserved IP Address.
 | SUN2000-17KTL-M2 | V100R001C00SPC141 | | sDongleA-05 | V100R001C00SPC127 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1 | Dongle WiFi connection  |
 | SUN2000-20KTL-M2 | V100R001C00SPC156 | | No | N/A | Serial  | No | No | Modbus Serial Connection
+| SUN2000-20KTL-M2 | V100R001C00SPC168 | | No | N/A | Serial  | No | No | Modbus Serial Connection
+
+***
+## Three Phase - SUN2000 M2 
+| Inverter model | Firmware | MBUS | Smart Dongle | Firmware | Connection Mode | Port | Slave | Comment |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SUN2000-40KTL-M3 | V100R001C20SPC144 | | No | N/A | Serial  | No | No | Modbus Serial Connection
 
 ***
 ## Three Phase - SUN2000 M5 
