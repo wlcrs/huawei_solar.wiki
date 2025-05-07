@@ -101,7 +101,9 @@ template:
       - name: "energy_pv_daily"
         unique_id: "PV Energy daily"
         state: >
-          {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.batteries_day_discharge') | float) + (states('sensor.batteries_day_charge') | float) }}
+          {% if is_state("sun.sun", "above_horizon") %} {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.batteries_day_discharge) | float) + (states('sensor.batteries_day_charge') | float) }}
+          {% else %} 0
+          {% endif %}
         device_class: energy
         state_class: total_increasing
         unit_of_measurement: 'kWh'
