@@ -23,6 +23,7 @@ _**Note:** Sorted model size, then sorted from oldest to newest firmware._
 | SUN2000-5KTL-L1 | V200R001C00SPC146 | | sDongleA-05 | V100R001C00SPC130 | | | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 502 | 1,16 | Second Inverter SUN2000-3.68KTL-L1 (Slave 16), Dongle Ethernet via home network |
 | SUN2000-5KTL-L1 | V200R001C00SPC146 | | No | N/A | | | Option A  | No | No | Modbus Serial Connection |
 | SUN2000-5KTL-L1 | V200R001C00SPC146 | | sDongleA-05 | V200R022C10SPC108 | Yes | V100R002C00SPC629 | [Option B](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png)  | 6607 | | 2 X 5kW inverters. |
+| SUN2000-5KTL-L1 | V200R001C00SPC149| | sDongleA-05 | V200R022C10SPC210 | | | Option A | 6607 | 0 | Dongle connected to V2C Trydan charger and Inverter AP connected to HA|
 | SUN2000-6KTL-L1 | V200R001C00SPC146 | | No | N/A | | | Option A | 502 | 0 | Inverter's internal WiFi connection. |
 | SUN2000-6KTL-L1 | V200R001C00SPC146 | | No | N/A | | | Option A | 6607 | 0 | Dongle WiFi connection|Over OpenWRT SNAT rule |
 | SUN2000-6KTL-L1 | V200R001C00SPC146 | | No | N/A | | | [Option A](https://user-images.githubusercontent.com/2150060/158995032-9ea75408-380e-482e-88e0-2c632d7539bb.png) | 6607 | 0 | Update from SPC107 to SCP125 closed all ports on internal WiFi. Hotspot works, bridged to that. |
