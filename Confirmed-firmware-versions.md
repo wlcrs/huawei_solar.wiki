@@ -1,0 +1,1 @@
+Working in a SUN2000-3.68KTL-L1 with firmware V200R001C00SPC146
