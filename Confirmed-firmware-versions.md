@@ -1,3 +1,6 @@
-Working in a SUN2000-3.68KTL-L1 with firmware V200R001C00SPC146
+| Model                  | Firmware               | Date Verified  |
+|------------------------|------------------------|----------------|
+| SUN2000-3.68KTL-L1     | V200R001C00SPC146      |                |
+| SUN2000-8KTL-M101074314-006 | V100R001C00SPC172 |                |
+| SUN2000-5KTL-L1        | V200R001C00SPC146      | 2025-07-15     |
 
-Working with SUN2000-8KTL-M101074314-006 with firmware V100R001C00SPC172
