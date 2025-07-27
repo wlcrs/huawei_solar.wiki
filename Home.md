@@ -23,11 +23,6 @@ If your installation includes a battery, you'll want to read some more informati
 - [Time of Use Control](https://github.com/wlcrs/huawei_solar/wiki/Time-of-Use-control): how to update the time-of-use periods of a battery
 - [Battery Charge/Discharge separately sensor](https://github.com/wlcrs/huawei_solar/wiki/Separate-Battery-charge-&-discharge-sensors): how to setup individual sensors charge & discharge Sensors for LUNA2000 Battery
 
-
-## Advanced subjects
-
-- [Defining custom sensors](https://github.com/wlcrs/huawei_solar/wiki/Defining-custom-sensors)
-
 ## Related projects
 
 * [Alternative HA Energy Dashboard](https://github.com/wlcrs/huawei_solar/wiki/Dashboards) is a collection of visualizations created by Joerg Heinemann. It gives a very detailed graphical overview of power flows and energy usage.
