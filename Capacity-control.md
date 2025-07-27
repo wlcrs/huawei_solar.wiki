@@ -4,7 +4,7 @@ In late 2022, Huawei added 'capacity control' to their LUNA2000 battery. This al
 
 Make sure that you have updated your battery firmware to a recent version (at least V100R002C00SPC116) for this feature to be available.
 
-**Note:** enabling capacity control prevents your inverter and battery from going to standby mode, which means that -even when idling- they will keep on drawing power ![between 75W-125W](https://github.com/wlcrs/huawei_solar/discussions/149) (depending on your installation) to keep all the electronics online. Take this into account when calculating your potential savings from enabling this feature.
+**Note:** enabling capacity control prevents your inverter and battery from going to standby mode, which means that -even when idling- they will keep on drawing power [between 75W-125W](https://github.com/wlcrs/huawei_solar/discussions/149) (depending on your installation) to keep all the electronics online. Take this into account when calculating your potential savings from enabling this feature.
 
 ## Usage
 
