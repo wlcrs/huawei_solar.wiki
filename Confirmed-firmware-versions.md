@@ -1,7 +1,9 @@
-| Model                  | Firmware               | Date Verified  |
-|------------------------|------------------------|----------------|
-| SUN2000-3.68KTL-L1     | V200R001C00SPC146      |                |
-| SUN2000-8KTL-M101074314-006 | V100R001C00SPC172 |                |
-| SUN2000-5KTL-L1        | V200R001C00SPC146      | 2025-07-15     |
-| SUN2000-40KTL-M3       | V100R001C20SPC134      | 2025-07-22     |
+| Model                  | Firmware               | Date Verified  | Comment  |
+|------------------------|------------------------|----------------|----------|
+| SUN2000-3.68KTL-L1     | V200R001C00SPC146      |                |          |
+| SUN2000-8KTL-M101074314-006 | V100R001C00SPC172 |                |          |
+| SUN2000-5KTL-L1        | V200R001C00SPC146      | 2025-07-15     |          |
+| SUN2000-40KTL-M3       | V100R001C20SPC134      | 2025-07-22     |          |
+| SUN2000-8KTL-M101074314-006      | V100R001C00SPC168      | 2025-08-04     | Main one with Dongle (connected to the next one) |
+| SUN2000-8KTL-M101074314-006      | V100R001C20SPC134      | 2025-08-04     | Secondary connected via serial wire              |
 
