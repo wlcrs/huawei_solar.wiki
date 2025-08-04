@@ -151,6 +151,11 @@ You need to enable "Local O&M" in "Settings" -> "Router connection settings" in 
 > [!TIP]
 > Please make sure to assign your inverter a static IP in your router, as otherwise you will need to re-configure the integration every time the IP dynamically allocated IP-address changes. 
 
+
+> [!TIP]
+> In case it can't connect, feel free to try `0` and `1` instead of `AUTO` for the slave IDs.
+
+
 ### Via the IP of your EMMA
 
 Activate Modbus TCP in the settings of your EMMA device. Make sure to turn TLS-encryption OFF and set the Client-IP either to the wildcard value '0.0.0.0' (=allow incoming connections from any source IP) or to the IP of your Home Assistant-device.
