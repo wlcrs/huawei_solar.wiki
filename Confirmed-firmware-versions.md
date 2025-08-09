@@ -7,4 +7,5 @@
 | SUN2000-8KTL-M101074314-006      | V100R001C00SPC168      | 2025-08-04     | Pair - Main one that provides Modbus |
 | SUN2000-8KTL-M101074314-006      | V100R001C20SPC134      | 2025-08-04     | Pair - Secondary one connected via serial wire to the one above |
 | SDongleA-05      | V200R025C00SPC100      | 2025-08-05    | Using Modbus TCP to query 2 cascaded inverters and a battery         |
-
+| SDongleA-05      | V200R022C10SPC210      | 2025-08-09    |                 |
+|SUN2000-15KTL-M5  | V200R023C10SPC211      | 2025-08-09    |                 |
