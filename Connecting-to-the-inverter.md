@@ -164,6 +164,9 @@ Activate Modbus TCP in the settings of your EMMA device. Make sure to turn TLS-e
 
 Enabling this will open port 502 on your EMMA device for incoming Modbus TCP connections.
 
+> [!NOTE]
+> When the EMMA is [unable to ping the default gateway](https://github.com/wlcrs/huawei_solar/discussions/1035#discussioncomment-14338862) or connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
+
 ### Via the IP of your SDongle 
 
 > [!IMPORTANT]
@@ -172,7 +175,7 @@ Enabling this will open port 502 on your EMMA device for incoming Modbus TCP con
 Activate Unrestricted Modbus TCP mode in the settings for Dongle communication in the Inverter (cfr. manual for [SDongleA-05](https://github.com/wlcrs/huawei_solar/files/9150658/sdonglea-05-modbus-tcp-guide.pdf)<sup>[‡](#modbus-enable)</sup> or [SDongle FE](https://github.com/wlcrs/huawei_solar/files/9150681/sdongle-fe-modbus-tcp-guide.pdf)
 
 > [!NOTE]
-> When the dongle is unable to connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
+> When the dongle is [unable to ping the default gateway](https://github.com/wlcrs/huawei_solar/discussions/1035#discussioncomment-14338862) or connect to the Huawei FusionSolar cloud (for example due to a service or network outage), it will periodically restart in an attempt to restore connectivity. This will also interrupt the connection to this integration.
 
 
 ![connecting with a dongle](https://user-images.githubusercontent.com/2150060/186599647-0fccf22c-30d3-4510-a83c-b93ebeb65e3e.png)
