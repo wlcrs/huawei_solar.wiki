@@ -13,3 +13,4 @@
 | SUN2000-5KTL-M101074320-006 | V100R001C00SPC170      | 2025-08-29    |                 |
 | SUN2000-10K-MAP0      | V200R024C00SPC102      | 2025-09-11     | Luna2000-20kWh, SDongleA-05, Modbus TCP |
 | SUN2000-10KTL-M1SUN2000-12 | V100R001C00SPC140      | 2025-09-12    |                 |
+| SUN2000-10KTL-M1 | V100R001C00SPC173      | 2025-10-12    |Luna2000-15kWh, SDongleA-05, connected directly to inverter port 6607 via wifi bridge using TP-Link WR802N                 |
