@@ -90,23 +90,31 @@ These are the lines to add in the `configuration.yaml` file in the `sensors` sec
 ```yaml
 template:
   - sensor:
-      - name: "energy_pv"
-        unique_id: "PV Energy"
+      - name: "PV total yield"
+        unique_id: "pv_total_yield"
+        icon: mdi:solar-power
         state: >
           {{ (states('sensor.inverter_total_yield') | float) - (states('sensor.batteries_total_discharge') | float) + (states('sensor.batteries_total_charge') | float) }}
         device_class: energy
         state_class: total_increasing
         unit_of_measurement: 'kWh'
+        availability: "{{ has_value('sensor.inverter_total_yield') and has_value('sensor.batteries_total_discharge') and has_value('sensor.batteries_total_charge') }}"
 
-      - name: "energy_pv_daily"
-        unique_id: "PV Energy daily"
+      - name: "PV daily yield"
+        unique_id: "pv_daily_yield"
+        icon: mdi:solar-power
         state: >
-          {% if is_state("sun.sun", "above_horizon") %} {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.batteries_day_discharge') | float) + (states('sensor.batteries_day_charge') | float) }}
-          {% else %} 0
+          {% set date_next_rising = (as_timestamp(state_attr('sun.sun', 'next_rising')) | timestamp_custom('%Y-%m-%d')) %}
+          {% set date_now = (as_timestamp(utcnow()) | timestamp_custom('%Y-%m-%d')) %}
+          {% if date_next_rising > date_now %}
+            {{ (states('sensor.inverter_daily_yield') | float) - (states('sensor.batteries_day_discharge') | float) + (states('sensor.batteries_day_charge') | float) }}
+          {% else %}
+            0
           {% endif %}
         device_class: energy
         state_class: total_increasing
         unit_of_measurement: 'kWh'
+        availability: "{{ has_value('sun.sun') and has_value('sensor.inverter_daily_yield') and has_value('sensor.batteries_day_discharge') and has_value('sensor.batteries_day_charge') }}"
 
 ```
 
