@@ -4,6 +4,7 @@
 | SUN2000-3.68KTL-L1     | V200R001C00SPC146      |                |          |
 | SUN2000-3KTL-L1     | V200R001C00SPC151      |     2025-12-03           |    SDongleA-05 ->V200R025C00SPC110 conected to home network port -  502   |
 | SUN2000-8KTL-M101074314-006 | V100R001C00SPC172 |                |          |
+| SUN2000-6KTL-M1        | V100R001C00SPC172      | 2025-12-01     |  Luna2000-15kWh, SDongleA-05, Scharger 22KW connected directly to inverter port 6607 via wifi bridge                  |
 | SUN2000-5KTL-L1        | V200R001C00SPC146      | 2025-07-15     |          |
 | SUN2000-40KTL-M3       | V100R001C20SPC134      | 2025-07-22     |          |
 | SUN2000-8KTL-M101074314-006      | V100R001C00SPC168      | 2025-08-04     | Pair - Main one that provides Modbus |
