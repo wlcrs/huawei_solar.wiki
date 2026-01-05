@@ -1,4 +1,4 @@
-This sensors report only the current charge power or current discharge power of the Battery. Useful for making nice graphs.
+This sensors report only the current charge power or current discharge power of the Battery. Usefull for making nice graphs.
 
 
 ```yaml
