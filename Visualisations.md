@@ -4,7 +4,7 @@ By using ApexCharts, you can create some fancy visualisations
 
 ## 24 hour overview
 
-![Outdoor temperature chart](https://user-images.githubusercontent.com/2150060/158994603-b0eea99c-7028-4417-ade7-137c5eecdf2b.png)
+![image](https://user-images.githubusercontent.com/2150060/158994603-b0eea99c-7028-4417-ade7-137c5eecdf2b.png)
 
 **Source:**
 ```yaml
