@@ -21,4 +21,4 @@
 | SUN2000-10KTL-M1 | V100R001C00SPC173      | 2025-10-12    |Luna2000-15kWh, SDongleA-05, connected directly to inverter port 6607 via wifi bridge using TP-Link WR802N                 |
 | SUN2000-20K-MB001076373-006 | V200R023C10SPC211 | 2025-10-28 | Luna2000-10KW-C1 battery, Sun2000-450W-P2 optimizers, Everything connected via EMMA pro on local network |
 | SUN2000L-3KTL | V100R001C00SPC334 | 2025-12-24 | Directly connected through home network WIFI on port 502 |  
-| SUN2000-10KTL-M1 | V100R001C00SPC174      | 2026-01-21    |Luna2000-10kWh, SDongleA-05, connected on port 502 via LAN
+| SUN2000-10KTL-M1 | V100R001C00SPC174      | 2026-01-21    |Luna2000-10kWh, SDongleA-05, Modbus TCP via LAN
