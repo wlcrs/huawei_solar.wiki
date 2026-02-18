@@ -229,7 +229,7 @@ config interface 'wlan'
         option defaultroute '0'
 ```
 
-Note that failing to set 'defaultroute' to 0 will result in loss of internet connectivity as the OpenWRT router will try to route all internet traffic over the inverter instead of your ISP!
+Note that failing to set 'defaultroute' to 0 will result in loss of internet connectivity as the OpenWRT router will try to route all internet traffic over the inverter instead of your ISP! Additionally you may need to set manually the metric of your interfaces, since "option defaultroute '0'" does not prevent the 'wlan' interface to create a link-scope route that may be used if its metric is low enough.
 
 `/etc/config/wireless`:
 
