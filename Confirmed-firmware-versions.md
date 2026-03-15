@@ -27,3 +27,4 @@
 | SUN2000-4.6KTL-L1 | V200R001C00SPC153 | 2026-02-24 | Network Connection A - Via the IP of the Inverter, LUNA2000-10kWh (V100R002C00SPC639), MBUS (V100R001C00SPC335)
 | SUN2000-6KTL-L1 | V200R001C00SPC149 | 2026-03-12 | Network Connection A - Via the IP of the Inverter, LUNA2000-15kWh (V100R002C00SPC632)
 | SUN2000-8KTL-M1 | V100R001C00SPC153 | 2026-03-13 | Network Connection C - Via the SDongle FE (wired connection) on port 502
+| SUN2000-4.6K-LB0 ! V300R024C00SPC106 | 2026-03-14 | Network Connection via Modbus TCP with Modbus RS485 converter DR164 RS485 Wifi by PUSR
