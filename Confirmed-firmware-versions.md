@@ -29,6 +29,7 @@
 | **SUN2000-8KTL-M1** | V100R001C00SPC172 | 2026-02-20 | Modbus TCP via LAN |
 | **SUN2000-8KTL-M1** | V100R001C00SPC153 | 2026-03-13 | Network Connection C - Via the SDongle FE (wired connection) on port 502 |
 | **SUN2000-8KTL-M1** | V100R001C00SPC172 | | |
+| **SUN2000-8KTL-M1** | V100R001C00SPC172 | 2026-04-13 | A Via the IP with which the inverter is directly connected to my home network|
 | **SUN2000-10KTL-M1** | V100R001C00SPC153 | 2025-09-04 | Pair - Secondary one connected via serial wire to the one above |
 | **SUN2000-10KTL-M1** | V100R001C00SPC140 | 2025-09-12 | |
 | **SUN2000-10KTL-M1** | V100R001C00SPC173 | 2025-10-12 | Luna2000-15kWh, SDongleA-05, connected directly to inverter port 6607 via wifi bridge using TP-Link WR802N |
