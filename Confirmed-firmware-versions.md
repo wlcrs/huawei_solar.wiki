@@ -15,6 +15,7 @@
 | Model | Firmware | Date Verified | Comment |
 | :--- | :--- | :--- | :--- |
 | **SUN2000-4.6K-LB0** | V300R024C00SPC106 | 2026-03-14 | Network Connection via Modbus TCP with Modbus RS485 converter DR164 RS485 Wifi by PUSR |
+| **SUN2000-4K-LB0**   | V300R024C00SPC109 | 2026-04-20 | Network Connection via Modbus TCP with Modbus RS485 converter PE11 RS485 LAN |
 
 ---
 
