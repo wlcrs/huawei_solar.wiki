@@ -8,6 +8,7 @@
 | **SUN2000-5KTL-L1** | V200R001C00SPC146 | 2025-07-15 | |
 | **SUN2000-5KTL-L1** | V200R001C00SPC151 | 2026-04-18 | Lan IP connection, with Installer Access |
 | **SUN2000-6KTL-L1** | V200R001C00SPC149 | 2026-03-12 | Network Connection A - Via the IP of the Inverter, LUNA2000-15kWh (V100R002C00SPC632) |
+| **SUN2000-6KTL-L1** | V200R001C00SPC125 | 2026-04-30 | Network Connection A - Via the IP of the Inverter, LUNA2000-10kWh (V100R002C00SPC116) |
 
 ---
 
