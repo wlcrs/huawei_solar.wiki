@@ -20,6 +20,13 @@
 
 ---
 
+### Single-Phase Inverters (LC0 series)
+| Model | Firmware | Date Verified | Comment |
+| :--- | :--- | :--- | :--- |
+| **SUN2000-10K-LC0** | V100R023C10SPC113 | 2026-05-01 | SDongleA-05 via Modbus TCP Modbus 502 Port ID 100 |
+
+---
+
 ### Three-Phase Inverters (M1 Series)
 | Model | Firmware | Date Verified | Comment |
 | :--- | :--- | :--- | :--- |
