@@ -58,3 +58,4 @@
 | **SUN2000-15KTL-M5** | V200R023C10SPC211 | 2025-08-09 | |
 | **SUN2000-20K-MB0** | V200R023C10SPC211 | 2025-10-28 | Luna2000-10KW-C1 battery, Sun2000-450W-P2 optimizers, Everything connected via EMMA pro on local network |
 | **SUN2000-40KTL-M3** | V100R001C20SPC134 | 2025-07-22 | |
+| **SUN2000-12K-M2** | V200R001C00SPC176 | 2026-06-20 | No battery, SDongleA-05, Modbus TCP |
