@@ -23,6 +23,8 @@ Also note, that when no TOU period is set, your battery may still be charged by 
 
 Also note that the example is contrived, but could be e.g. for charging electric cars from 3-6, ensuring a minimum SOC for the battery at 6, and another "non-use" period from 14-17, before a peak electricity cost period from e.g. 17-21.
 
+And another note for setups where an EMMA is present. The settings for TOU are not taken from the battery but from EMMA. In this case, the sensor that reflects the TOU is called `sensor.emma_none` (fiendly name "EMMA") and not `sensor.batteries_tou_charging_and_discharging_periods` (friendly name "TOU charging and discharging periods"). The latter returns the default values in this particular setup (see [this](https://github.com/wlcrs/huawei_solar/issues/1403)).
+
 ## Interaction with FusionSolar
 
 It is also possible to set these values through the FusionSolar app ('Devices' -> 'Connected devices' -> 'Dongle' -> Three dots '...' in upper right corner -> 'Parameter settings').
