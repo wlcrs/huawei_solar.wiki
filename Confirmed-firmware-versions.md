@@ -6,6 +6,7 @@
 | **SUN2000-3KTL-L1** | V200R001C00SPC151 | 2025-12-03 | SDongleA-05 -> V200R025C00SPC110 connected to home network port 502 |
 | **SUN2000L-3KTL** | V100R001C00SPC334 | 2025-12-24 | Directly connected through home network WIFI on port 502 |
 | **SUN2000-4.6KTL-L1** | V200R001C00SPC153 | 2026-02-24 | Network Connection A - Via the IP of the Inverter, LUNA2000-10kWh (V100R002C00SPC639), MBUS (V100R001C00SPC335) |
+| **SUN2000-6KTL-L1** | V200R001C00SPC146 | 2025-08-15 | Wired connection via the IP of EMMA-02A, LUNA2000-14kWh (V200R025C00SPC100) |
 | **SUN2000-6KTL-L1** | V200R001C00SPC149 | 2026-03-12 | Network Connection A - Via the IP of the Inverter, LUNA2000-15kWh (V100R002C00SPC632) |
 | **SUN2000-5KTL-L1** | V200R001C00SPC151 | 2026-04-18 | Lan IP connection, with Installer Access |
 | **SUN2000-6KTL-L1** | V200R001C00SPC125 | 2026-04-30 | Network Connection A - Via the IP of the Inverter, LUNA2000-10kWh (V100R002C00SPC116) |
