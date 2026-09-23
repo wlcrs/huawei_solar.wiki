@@ -64,3 +64,9 @@
 | **SUN2000-12K-M2** | V200R001C00SPC176 | 2026-06-20 | No battery, SDongleA-05, Modbus TCP |
 | **SUN2000-40KTL-M3** | V100R001C20SPC155 | 2026-07-19 | |
 | **SUN2000-20KTL-M2** | V100R001C00SPC172 | 2026-07-19 | |
+---
+
+### iStore Inverters (Huawei residential solar w/Australian approval)
+| Model | Firmware | Date Verified | Huawei Model | Comment |
+| :--- | :--- | :--- | :--- | :--- |
+| **IS-HYB-5000-1PH** | V200R001C00SPC142 | 2026-09-23 | SUN2000-5KTL-L1? | Connected to home router via WiFi (dongle)
