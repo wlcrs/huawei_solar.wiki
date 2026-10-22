@@ -12,6 +12,7 @@
 | **SUN2000-6KTL-L1** | V200R001C00SPC125 | 2026-04-30 | Network Connection A - Via the IP of the Inverter, LUNA2000-10kWh (V100R002C00SPC116) |
 | **SUN2000-4KTL-L1** | V200R001C00SPC130 | 2026-06-12 | Direct connection through WIFI, EW11 on port 8899. EW11 firmware 1.44.1 |
 | **SUN2000-4KTL-L1** | V200R001C00SPC155 | 2026-07-02 | Connected to home router via internal WiFi (no dongle), network mode, port 6607, elevated permissions, slave ID AUTO or 0 |
+| **SUN2000-4.6KTL-L1** | V200R001C00SPC157 | 2026-10-22 | SDongleA-05 -> V200R022C10SPC210 connected to home network port 502 |
 ---
 
 ### Single-Phase Inverters (LB0 series)
