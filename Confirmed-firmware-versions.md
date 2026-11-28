@@ -66,6 +66,10 @@
 | **SUN2000-40KTL-M3** | V100R001C20SPC155 | 2026-07-19 | |
 | **SUN2000-20KTL-M2** | V100R001C00SPC172 | 2026-07-19 | |
 ---
+### SmartAssistant EMMA-A02
+| Model | Firmware | Date Verified | Huawei Model | Comment |
+| :--- | :--- | :--- | :--- | :--- |
+| **EMMA-A02** | SmartHEMS V100R025C00SPC142 | 2026-11-28 | EMMA-A02 | Network connection 
 
 ### iStore Inverters (Huawei residential solar w/Australian approval)
 | Model | Firmware | Date Verified | Huawei Model | Comment |
